@@ -60,7 +60,7 @@ export const name = 'dsh-token-metrics'
  * selfReload 在激活前会拿它和「期望版本」比对，确保替换上去的确实是新代码，
  * 而不是缓存里的旧对象。因此这个值必须跟着 package.json 一起更新。
  */
-export const version = '0.4.1'
+export const version = '0.5.1'
 
 /** 本包目录（file:// URL，带尾斜杠），热重载与自更新用它定位文件。 */
 const PACKAGE_URL = new URL('./', import.meta.url).href
@@ -493,40 +493,63 @@ export class ProviderNameBook {
 }
 
 /**
- * 读宿主配置里各 provider 的 `displayName`。
+ * 读宿主配置里各 provider 的 `displayName` 与模型清单。
  *
  * 走 `configEditor.configuration()`：它返回每个配置节的 override / inherited
- * 两层，provider 条目在 `providers[route]` 下。宿主里没配 displayName 的路由
- * 不出现，调用方回落到路由名本身。
+ * 两层，provider 条目在 `providers[route]` 下。宿主「模型」页新增供应商后
+ * 这里立刻能读到 —— 插件据此把**还没有任何调用**的供应商也列进筛选器与
+ * 定价清单，而不是等第一次调用才出现。
  *
- * 30s 缓存：snapshot() 每次写入都可能触发，配置读一次就够，别每帧都遍历。
+ * 返回 `{ names, providers }`：
+ *   names     route -> displayName（只含配了名字的）
+ *   providers [{ route, name, models: [{ id, name }] }]
+ *
+ * 5s 缓存：snapshot() 每次都会调用，配置读一次就够；缓存太长会让「刚新增的
+ * 供应商」迟迟不出现，太短则每帧都遍历整棵配置树。
  */
-function createDshProviderNames(ctx) {
+function createDshProviderCatalog(ctx) {
+  const CONFIG_CACHE_MS = 5_000
   let cachedAt = 0
-  let cached = {}
+  let cached = { names: {}, providers: [] }
   return () => {
     const now = Date.now()
-    if (now - cachedAt < 30_000) return cached
+    if (now - cachedAt < CONFIG_CACHE_MS) return cached
     const names = {}
+    const providers = new Map()
     try {
       const rows = ctx.get('configEditor')?.configuration?.() ?? []
       for (const row of rows) {
-        for (const layer of [row?.override, row?.inherited]) {
-          const providers = layer?.providers
-          if (providers === null || typeof providers !== 'object') continue
-          for (const [route, entry] of Object.entries(providers)) {
-            const display = entry?.displayName
-            if (typeof display === 'string' && display.trim() !== '') {
-              names[String(route)] = display.trim().slice(0, MAX_PROVIDER_NAME)
+        // 继承层先铺、override 后写：同一路由用户在 profile 里的配置优先。
+        for (const layer of [row?.inherited, row?.override]) {
+          const entries = layer?.providers
+          if (entries === null || typeof entries !== 'object') continue
+          for (const [routeKey, entry] of Object.entries(entries)) {
+            const route = String(routeKey)
+            if (route === '') continue
+            const display = typeof entry?.displayName === 'string' ? entry.displayName.trim() : ''
+            if (display !== '') names[route] = display.slice(0, MAX_PROVIDER_NAME)
+            const target = providers.get(route) ?? { route, name: '', models: [] }
+            if (display !== '') target.name = display.slice(0, MAX_PROVIDER_NAME)
+            const models = Array.isArray(entry?.models) ? entry.models : []
+            const seen = new Set(target.models.map((model) => model.id))
+            for (const model of models) {
+              const id = typeof model?.id === 'string' ? model.id.trim() : ''
+              if (id === '' || seen.has(id)) continue
+              seen.add(id)
+              const label = typeof model?.name === 'string' && model.name.trim() !== ''
+                ? model.name.trim()
+                : id
+              target.models.push({ id, name: label.slice(0, 80) })
             }
+            providers.set(route, target)
           }
         }
       }
     } catch {
-      // configEditor 不可用（旧宿主 / 未注入）：只用手填名
+      // configEditor 不可用（旧宿主 / 未注入）：只用手填名，catalog 为空
     }
+    cached = { names, providers: [...providers.values()] }
     cachedAt = now
-    cached = names
     return cached
   }
 }
@@ -1089,6 +1112,13 @@ class TokenUsageTracker {
     }).load()
     /** 宿主 displayName 的取值器：apply() 拿到 ctx 后才注入。 */
     this.dshProviderNames = () => ({})
+    /**
+     * 宿主里「已配置的供应商与模型」目录（含还没有调用的）。
+     *
+     * 元素形如 `{ route, name, models: [{ id, name }] }`。由 apply() 注入，
+     * 筛选器与定价清单据此识别刚在 DSH 里新增的供应商。
+     */
+    this.dshProviderCatalog = () => []
     /**
      * 第三方余额与订阅额度。
      *
@@ -2082,6 +2112,14 @@ class TokenUsageTracker {
        */
       providerNames: this.providerNameMap(),
       /**
+       * 宿主「模型」页里已配置的供应商与模型（含还没有任何调用的）。
+       *
+       * 页面把它和 `byModel` 的用量数据合并：刚在 DSH 里新增的供应商立刻
+       * 出现在模型筛选器里，对应的模型也直接进「未定价 / 通用价」清单，
+       * 不用等第一次调用。
+       */
+      providerCatalog: this.dshProviderCatalog?.() ?? [],
+      /**
        * 只有手填的那层（不含宿主 displayName）。
        *
        * 页面上的编辑框要区分「这个名字来自 DSH 配置」还是「用户在插件里改的」，
@@ -2180,6 +2218,47 @@ class TokenUsageTracker {
               // 该模型有多少用量落在谷时，供页面说明
               offPeakTokens: peakBuckets?.off?.totalTokens ?? 0,
             }),
+          }
+        }
+        /**
+         * DSH 里已配置、但还没有任何调用的供应商与模型。
+         *
+         * 只看 `byModel` 的话，用户刚在宿主「模型」页加完供应商，插件里既选
+         * 不到它、也没地方提前补价 —— 必须等第一次调用。这里把配置里的模型
+         * 补进「未定价 / 通用价」清单，让新增供应商立刻可见；一旦产生调用，
+         * 它们会由上面的循环接管，不会重复。
+         */
+        const usageKeys = new Set(Object.keys(this.store.byModel))
+        const catalogSeen = new Set()
+        for (const provider of this.dshProviderCatalog?.() ?? []) {
+          const route = provider?.route
+          if (typeof route !== 'string' || route === '') continue
+          for (const model of provider.models ?? []) {
+            const modelId = model?.id
+            if (typeof modelId !== 'string' || modelId === '') continue
+            const key = `${route}/${modelId}`
+            if (usageKeys.has(key) || catalogSeen.has(key)) continue
+            catalogSeen.add(key)
+            const price = book.priceFor(route, modelId)
+            if (price === undefined) {
+              unpriced.push({
+                model: key,
+                provider: route,
+                modelName: modelId,
+                tokens: 0,
+                // 标记「还没有调用」：前端据此区分「未定价」与「未定价且未使用」，
+                // 不把 0 用量误报成「今天金额偏低」。
+                unused: true,
+              })
+            } else if (price.scope === 'model') {
+              sharedPrice.push({
+                model: key,
+                provider: route,
+                modelName: modelId,
+                tokens: 0,
+                unused: true,
+              })
+            }
           }
         }
         // 按模型名合并（与占比图同一口径），供页面表格直接用
@@ -3085,12 +3164,16 @@ export function apply(ctx, rawConfig) {
   const config = resolveConfig(rawConfig)
   const { tracker, fresh } = acquireTracker(logger, BUILD_ID, config)
   /**
-   * 注入宿主 provider 显示名来源。
+   * 注入宿主 provider 显示名与「已配置供应商/模型」目录。
    *
    * 每次 apply 都重新挂：configEditor 只在 ctx 上，而 tracker 是跨热重载
    * 复用的单例（同 buildId 会被复用），所以不能只在构造时赋值。
+   * 目录让「刚在 DSH 里加好、还没有任何调用」的供应商立刻出现在筛选器与
+   * 定价清单里。
    */
-  tracker.dshProviderNames = createDshProviderNames(ctx)
+  const readDshProviderCatalog = createDshProviderCatalog(ctx)
+  tracker.dshProviderNames = () => readDshProviderCatalog().names
+  tracker.dshProviderCatalog = () => readDshProviderCatalog().providers
   // 配置已经存着的峰谷时段，启动后按小时明细把「今天」重算一次（幂等）：
   // 用户保存配置的时刻可能早于这段重算逻辑，不补这一步就得让他再保存一遍。
   try {

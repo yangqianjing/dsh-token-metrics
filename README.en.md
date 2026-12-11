@@ -133,7 +133,8 @@ so they do not pop up repeatedly.
 - **Time ranges**: today, last 7 days, all time
 - **Charts**: one switchable main trend chart (total / hit rate / input breakdown / **by model** / **cost** — smooth curves, axis ticks, hover for exact values) plus a donut chart of model share
 - **Adaptive trend granularity**: by hour for today, by day for last 7 days, by month for all; a year picker appears once data spans multiple years
-- **Model filter**: a multi-select dropdown — pick one model, several, or clear the selection; metric cards and the trend chart refresh together
+- **Model filter**: a two-level dropdown (provider → that provider's models) with whole-group selection; providers newly added in DSH appear instantly (marked "no usage yet"), without waiting for the first call
+- **Pricing panel**: a collapsible "pricing" panel grouping unpriced / shared-price / overridden models, so models of a new provider can be priced before they are ever called
 - **Model merging**: the donut and trend merge by **model name** across providers, while the detail table still splits by provider
 - **Chart colors**: category colors ship light and dark values and follow the theme
 - **Detail tables**: switch between model / origin / project / provider / account / date views. Per-session detail is hidden by default and can be enabled

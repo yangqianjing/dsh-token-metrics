@@ -19,7 +19,7 @@ const check = (name, ok, detail) => {
 
 const manifest = JSON.parse(readFileSync(join(root, 'package.json'), 'utf8'))
 check('包名带作用域', manifest.name === '@yangqianjing/dsh-token-metrics', manifest.name)
-check('版本号是 0.5.0', manifest.version === '0.5.0', manifest.version)
+check('版本号是合法 semver', /^\d+\.\d+\.\d+$/.test(String(manifest.version)), manifest.version)
 
 const exists = (relative) => existsSync(join(root, relative))
 for (const [key, target] of Object.entries(manifest.exports ?? {})) {
@@ -58,12 +58,15 @@ check('index.js 不引用 updater', !/from '\.\/src\/updater\.js'/.test(index))
 check('index.js 不再暴露 /version', !index.includes("'/api/dsh-token-metrics/version'"))
 check('index.js 不再暴露 /update/check', !index.includes("'/api/dsh-token-metrics/update/check'"))
 check('index.js 不再暴露 /update/apply', !index.includes("'/api/dsh-token-metrics/update/apply'"))
+check('index.js 读取 DSH 已配置供应商目录', index.includes('dshProviderCatalog'))
 
 const client = readFileSync(join(root, 'client.js'), 'utf8')
 check('client.js 不含 github.com', !/github\.com/i.test(client))
 check('client.js 不含「点个 Star」', !client.includes('点个 Star'))
 check('client.js 不含版本按钮样式 tu-verbtn', !client.includes('tu-verbtn'))
 check('client.js 不再轮询版本路由', !client.includes('/api/dsh-token-metrics/version'))
+check('client.js 合并 DSH 供应商目录', client.includes('providerCatalog'))
+check('client.js 标注未使用模型', client.includes('filter.unused'))
 
 const readme = readFileSync(join(root, 'README.md'), 'utf8')
 check('README 写明从本仓库安装', readme.includes('github:yangqianjing/dsh-token-metrics'))

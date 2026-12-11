@@ -208,6 +208,7 @@ window.__ModuleLoader__.load({
       'filter.providerGroupHint': '点供应商名可全选该供应商下的模型',
       'filter.providerModels': '{n} 个模型',
       'filter.routeTokens': '累计 {tokens} tokens',
+      'filter.unused': '未使用',
       'field.total': '总量',
       'field.cost': '总成本',
       'budget.daily': '今日预算',
@@ -794,6 +795,7 @@ window.__ModuleLoader__.load({
       'filter.providerGroupHint': 'Click a provider name to pick all of its models',
       'filter.providerModels': '{n} models',
       'filter.routeTokens': '{tokens} tokens total',
+      'filter.unused': 'no usage yet',
       'field.total': 'Total',
       'field.cost': 'Cost',
       'budget.daily': 'Daily budget',
@@ -3814,6 +3816,9 @@ body[data-ds-dark-theme] .tu-toasts,
   font-size: 10.5px;
   color: var(--dsw-alias-label-secondary);
   font-variant-numeric: tabular-nums;
+}
+.tu-dropitem-tokens[data-unused='true'] {
+  opacity: 0.65;
 }
 .tu-modal-backdrop {
   position: fixed;
@@ -8211,6 +8216,10 @@ function formatMoneyText(value) {
        * 数据源必须用 `byModel`（`provider/model` 路由级），不能用 byModelName：
        * 后者跨供应商合并，同名模型会糊成一条，用户就选不到「星辰的
        * gpt-6.1-sol」，看起来像「只有几个模型」。
+       *
+       * 还要并上 `providerCatalog`：DSH「模型」页里刚新增、还没有任何调用的
+       * 供应商与模型不会有 `byModel` 记录，只在用量里找的话用户就看不到它们。
+       * 这类条目 `unused: true`，下拉里显示「未使用」而不是 0。
        */
       const modelGroups = useMemo(() => {
         const byModel = data?.byModel ?? {}
@@ -8238,13 +8247,48 @@ function formatMoneyText(value) {
             tokens,
           })
         }
+        // 宿主里已配置、但还没有用量的供应商 / 模型
+        const catalog = Array.isArray(data?.providerCatalog) ? data.providerCatalog : []
+        for (const provider of catalog) {
+          const route = typeof provider?.route === 'string' ? provider.route : ''
+          if (route === '') continue
+          if (!groups.has(route)) {
+            groups.set(route, {
+              route,
+              label: providerLabelOf(data, route),
+              tokens: 0,
+              items: [],
+            })
+          }
+          const group = groups.get(route)
+          const known = new Set(group.items.map((item) => item.key))
+          for (const model of provider.models ?? []) {
+            const id = typeof model?.id === 'string' ? model.id : ''
+            if (id === '') continue
+            const key = `${route}/${id}`
+            if (known.has(key)) continue
+            known.add(key)
+            group.items.push({
+              key,
+              model: id,
+              label: displayModel(model?.name ?? id),
+              tokens: 0,
+              unused: true,
+            })
+          }
+        }
         return [...groups.values()]
           .map((group) => ({
             ...group,
-            // 组内按用量降序：用户要选的多半是正在花钱的那个模型
-            items: group.items.sort((a, b) => b.tokens - a.tokens),
+            // 组内按用量降序；同样没有用量时按名字排，保证顺序稳定
+            items: group.items.sort((a, b) => b.tokens - a.tokens
+              || (a.unused === b.unused ? 0 : a.unused === true ? 1 : -1)
+              || String(a.label).localeCompare(String(b.label), 'zh')),
           }))
-          .sort((a, b) => b.tokens - a.tokens)
+          // 配置里只声明了供应商、还没加模型时不给空分组
+          .filter((group) => group.items.length > 0)
+          .sort((a, b) => b.tokens - a.tokens
+            || String(a.label).localeCompare(String(b.label), 'zh'))
       }, [data, displayModel])
 
       const toggleRoute = (routeKey) => {
@@ -10109,7 +10153,13 @@ function formatMoneyText(value) {
               type: 'button',
               className: 'tu-dropbtn',
               'data-open': modelMenuOpen ? 'true' : 'false',
-              onClick: () => setModelMenuOpen((open) => !open),
+              onClick: () => {
+                const next = !modelMenuOpen
+                setModelMenuOpen(next)
+                // 用户刚在 DSH 里加了供应商，会立刻点开这个下拉找它；
+                // 顺手拉一次快照，不用等下一轮轮询。
+                if (next) void refresh()
+              },
               'aria-expanded': modelMenuOpen ? 'true' : 'false',
               title: selectedRoutes.length === 1 ? routeLabelOf(selectedRoutes[0]) : undefined,
             },
@@ -10166,14 +10216,20 @@ function formatMoneyText(value) {
                       type: 'button',
                       className: 'tu-dropitem tu-dropitem-sub',
                       'data-checked': selectedRoutes.includes(item.key) ? 'true' : 'false',
-                      title: `${item.key} · ${t('filter.routeTokens')
-                        .replace('{tokens}', formatNumber(item.tokens))}`,
+                      // 刚配置、还没调用过的模型没有 token 数，明确写「未使用」，
+                      // 不要显示成 0 让人以为统计丢了数据。
+                      title: `${item.key} · ${item.unused === true
+                        ? t('filter.unused')
+                        : t('filter.routeTokens').replace('{tokens}', formatNumber(item.tokens))}`,
                       onClick: () => toggleRoute(item.key),
                     },
                     h('span', { className: 'tu-check' },
                       selectedRoutes.includes(item.key) ? '✓' : ''),
                     h('span', { className: 'tu-dropitem-name' }, item.label),
-                    h('span', { className: 'tu-dropitem-tokens' }, formatCompact(item.tokens)),
+                    h('span', {
+                      className: 'tu-dropitem-tokens',
+                      'data-unused': item.unused === true ? 'true' : undefined,
+                    }, item.unused === true ? t('filter.unused') : formatCompact(item.tokens)),
                     )),
                   )
                 }),
@@ -12554,7 +12610,12 @@ function formatMoneyText(value) {
         // 有未定价模型时标黄，提醒「金额偏低」这件事
         'data-warn': unpriced.length > 0 ? 'true' : undefined,
         'aria-expanded': pricingOpen ? 'true' : 'false',
-        onClick: () => setPricingOpen((open) => !open),
+        onClick: () => {
+          const next = !pricingOpen
+          setPricingOpen(next)
+          // 与模型下拉同理：刚新增的供应商要在定价清单里立刻可见。
+          if (next) void refresh()
+        },
         title: t('cost.pricingHint'),
       },
       h('span', { className: 'tu-pricing-toggle-text' },
