@@ -33,6 +33,8 @@ for (const [key, target] of Object.entries(manifest.exports ?? {})) {
 }
 
 const walk = (dir) => readdirSync(dir).flatMap((name) => {
+  // .git 与依赖目录不算发布内容，否则计数会失真
+  if (name === '.git' || name === 'node_modules') return []
   const full = join(dir, name)
   return statSync(full).isDirectory() ? walk(full) : [full]
 })
