@@ -92,7 +92,7 @@ for (const entry of MIRROR) {
 // —— 2. cordis.patch.yml：插件行 name 必须是仓库包名 ——
 const patchSource = readFileSync(join(source, 'cordis.patch.yml'), 'utf8')
 const patched = patchSource.replace(
-  /(- id:\s*token-metrics\s*\n\s*name:\s*)'[^']*'/,
+  /(- id:\s*token-metrics\s*\r?\n\s*name:\s*)('[^']*'|\S+)/,
   `$1'${nextManifest.name}'`,
 )
 if (patched === patchSource && !patchSource.includes(`'${nextManifest.name}'`)) {
