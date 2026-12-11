@@ -1,0 +1,4587 @@
+{
+  "generatedAt": 1796887221814,
+  "today": "2026-12-10",
+  "totals": {
+    "all": {
+      "calls": 2600,
+      "inputTokens": 30138376,
+      "outputTokens": 2676068,
+      "cacheReadTokens": 311193499,
+      "cacheWriteTokens": 0,
+      "reasoningTokens": 0,
+      "totalTokens": 344007943,
+      "cacheHitRate": 0.9117035993195771
+    },
+    "today": {
+      "calls": 463,
+      "inputTokens": 2835236,
+      "outputTokens": 448201,
+      "cacheReadTokens": 65134496,
+      "cacheWriteTokens": 0,
+      "reasoningTokens": 0,
+      "totalTokens": 68417933,
+      "cacheHitRate": 0.9582867856533552
+    },
+    "week": {
+      "calls": 508,
+      "inputTokens": 3228944,
+      "outputTokens": 481495,
+      "cacheReadTokens": 68168783,
+      "cacheWriteTokens": 0,
+      "reasoningTokens": 0,
+      "totalTokens": 71879222,
+      "cacheHitRate": 0.9547752549601474
+    }
+  },
+  "trend": {
+    "2026-10-13": {
+      "calls": 1,
+      "inputTokens": 917,
+      "outputTokens": 95,
+      "cacheReadTokens": 256,
+      "cacheWriteTokens": 0,
+      "reasoningTokens": 0,
+      "totalTokens": 1268,
+      "cacheHitRate": 0.21824381926683717
+    },
+    "2026-11-13": {
+      "calls": 79,
+      "inputTokens": 288897,
+      "outputTokens": 209274,
+      "cacheReadTokens": 4381824,
+      "cacheWriteTokens": 0,
+      "reasoningTokens": 0,
+      "totalTokens": 4879995,
+      "cacheHitRate": 0.9381472367970598
+    },
+    "2026-11-15": {
+      "calls": 28,
+      "inputTokens": 121924,
+      "outputTokens": 32931,
+      "cacheReadTokens": 2160256,
+      "cacheWriteTokens": 0,
+      "reasoningTokens": 0,
+      "totalTokens": 2315111,
+      "cacheHitRate": 0.9465756425873507
+    },
+    "2026-11-16": {
+      "calls": 203,
+      "inputTokens": 301630,
+      "outputTokens": 171861,
+      "cacheReadTokens": 25943424,
+      "cacheWriteTokens": 0,
+      "reasoningTokens": 0,
+      "totalTokens": 26416915,
+      "cacheHitRate": 0.9885071678648479
+    },
+    "2026-11-17": {
+      "calls": 5,
+      "inputTokens": 11858,
+      "outputTokens": 1528,
+      "cacheReadTokens": 45440,
+      "cacheWriteTokens": 0,
+      "reasoningTokens": 0,
+      "totalTokens": 58826,
+      "cacheHitRate": 0.7930468777269712
+    },
+    "2026-11-19": {
+      "calls": 22,
+      "inputTokens": 43662,
+      "outputTokens": 9590,
+      "cacheReadTokens": 332288,
+      "cacheWriteTokens": 0,
+      "reasoningTokens": 0,
+      "totalTokens": 385540,
+      "cacheHitRate": 0.8838622157201755
+    },
+    "2026-11-20": {
+      "calls": 34,
+      "inputTokens": 354592,
+      "outputTokens": 35350,
+      "cacheReadTokens": 768750,
+      "cacheWriteTokens": 0,
+      "reasoningTokens": 0,
+      "totalTokens": 1158692,
+      "cacheHitRate": 0.6843419012197532
+    },
+    "2026-11-21": {
+      "calls": 145,
+      "inputTokens": 903830,
+      "outputTokens": 87071,
+      "cacheReadTokens": 8647671,
+      "cacheWriteTokens": 0,
+      "reasoningTokens": 0,
+      "totalTokens": 9638572,
+      "cacheHitRate": 0.9053729879733039
+    },
+    "2026-11-22": {
+      "calls": 386,
+      "inputTokens": 618660,
+      "outputTokens": 518039,
+      "cacheReadTokens": 49349888,
+      "cacheWriteTokens": 0,
+      "reasoningTokens": 0,
+      "totalTokens": 50486587,
+      "cacheHitRate": 0.9876190118632224
+    },
+    "2026-11-23": {
+      "calls": 272,
+      "inputTokens": 1302309,
+      "outputTokens": 379296,
+      "cacheReadTokens": 54296064,
+      "cacheWriteTokens": 0,
+      "reasoningTokens": 0,
+      "totalTokens": 55977669,
+      "cacheHitRate": 0.9765764908264492
+    },
+    "2026-11-24": {
+      "calls": 65,
+      "inputTokens": 119434,
+      "outputTokens": 125888,
+      "cacheReadTokens": 2550144,
+      "cacheWriteTokens": 0,
+      "reasoningTokens": 0,
+      "totalTokens": 2795466,
+      "cacheHitRate": 0.955261093700952
+    },
+    "2026-11-28": {
+      "calls": 3,
+      "inputTokens": 8614,
+      "outputTokens": 183,
+      "cacheReadTokens": 18,
+      "cacheWriteTokens": 0,
+      "reasoningTokens": 0,
+      "totalTokens": 8815,
+      "cacheHitRate": 0.0020852641334569047
+    },
+    "2026-12-01": {
+      "calls": 16,
+      "inputTokens": 13320990,
+      "outputTokens": 105930,
+      "cacheReadTokens": 268983,
+      "cacheWriteTokens": 0,
+      "reasoningTokens": 0,
+      "totalTokens": 13695903,
+      "cacheHitRate": 0.0197927545551415
+    },
+    "2026-12-02": {
+      "calls": 833,
+      "inputTokens": 9512115,
+      "outputTokens": 517537,
+      "cacheReadTokens": 94279710,
+      "cacheWriteTokens": 0,
+      "reasoningTokens": 0,
+      "totalTokens": 104309362,
+      "cacheHitRate": 0.9083539093758106
+    },
+    "2026-12-08": {
+      "calls": 45,
+      "inputTokens": 393708,
+      "outputTokens": 33294,
+      "cacheReadTokens": 3034287,
+      "cacheWriteTokens": 0,
+      "reasoningTokens": 0,
+      "totalTokens": 3461289,
+      "cacheHitRate": 0.8851491907076877
+    },
+    "2026-12-10": {
+      "calls": 463,
+      "inputTokens": 2835236,
+      "outputTokens": 448201,
+      "cacheReadTokens": 65134496,
+      "cacheWriteTokens": 0,
+      "reasoningTokens": 0,
+      "totalTokens": 68417933,
+      "cacheHitRate": 0.9582867856533552
+    }
+  },
+  "config": {
+    "showSessions": false,
+    "trackFailedAttempts": false,
+    "snapshotCacheMs": 3000,
+    "retentionDays": 400,
+    "maxTrendSeries": 6,
+    "budget": {
+      "dailyUsd": 0,
+      "monthlyUsd": 0,
+      "warnPercent": 80,
+      "groups": []
+    },
+    "alertThresholds": {
+      "balanceLowUsd": 5,
+      "quotaLowPercent": 10,
+      "peakLeadMinutes": 10
+    }
+  },
+  "byDay": {
+    "2026-10-13": {
+      "calls": 1,
+      "inputTokens": 917,
+      "outputTokens": 95,
+      "cacheReadTokens": 256,
+      "cacheWriteTokens": 0,
+      "reasoningTokens": 0,
+      "totalTokens": 1268
+    },
+    "2026-11-13": {
+      "calls": 79,
+      "inputTokens": 288897,
+      "outputTokens": 209274,
+      "cacheReadTokens": 4381824,
+      "cacheWriteTokens": 0,
+      "reasoningTokens": 0,
+      "totalTokens": 4879995
+    },
+    "2026-11-15": {
+      "calls": 28,
+      "inputTokens": 121924,
+      "outputTokens": 32931,
+      "cacheReadTokens": 2160256,
+      "cacheWriteTokens": 0,
+      "reasoningTokens": 0,
+      "totalTokens": 2315111
+    },
+    "2026-11-16": {
+      "calls": 203,
+      "inputTokens": 301630,
+      "outputTokens": 171861,
+      "cacheReadTokens": 25943424,
+      "cacheWriteTokens": 0,
+      "reasoningTokens": 0,
+      "totalTokens": 26416915
+    },
+    "2026-11-17": {
+      "calls": 5,
+      "inputTokens": 11858,
+      "outputTokens": 1528,
+      "cacheReadTokens": 45440,
+      "cacheWriteTokens": 0,
+      "reasoningTokens": 0,
+      "totalTokens": 58826
+    },
+    "2026-11-19": {
+      "calls": 22,
+      "inputTokens": 43662,
+      "outputTokens": 9590,
+      "cacheReadTokens": 332288,
+      "cacheWriteTokens": 0,
+      "reasoningTokens": 0,
+      "totalTokens": 385540
+    },
+    "2026-11-20": {
+      "calls": 34,
+      "inputTokens": 354592,
+      "outputTokens": 35350,
+      "cacheReadTokens": 768750,
+      "cacheWriteTokens": 0,
+      "reasoningTokens": 0,
+      "totalTokens": 1158692
+    },
+    "2026-11-21": {
+      "calls": 145,
+      "inputTokens": 903830,
+      "outputTokens": 87071,
+      "cacheReadTokens": 8647671,
+      "cacheWriteTokens": 0,
+      "reasoningTokens": 0,
+      "totalTokens": 9638572
+    },
+    "2026-11-22": {
+      "calls": 386,
+      "inputTokens": 618660,
+      "outputTokens": 518039,
+      "cacheReadTokens": 49349888,
+      "cacheWriteTokens": 0,
+      "reasoningTokens": 0,
+      "totalTokens": 50486587
+    },
+    "2026-11-23": {
+      "calls": 272,
+      "inputTokens": 1302309,
+      "outputTokens": 379296,
+      "cacheReadTokens": 54296064,
+      "cacheWriteTokens": 0,
+      "reasoningTokens": 0,
+      "totalTokens": 55977669
+    },
+    "2026-11-24": {
+      "calls": 65,
+      "inputTokens": 119434,
+      "outputTokens": 125888,
+      "cacheReadTokens": 2550144,
+      "cacheWriteTokens": 0,
+      "reasoningTokens": 0,
+      "totalTokens": 2795466
+    },
+    "2026-11-28": {
+      "calls": 3,
+      "inputTokens": 8614,
+      "outputTokens": 183,
+      "cacheReadTokens": 18,
+      "cacheWriteTokens": 0,
+      "reasoningTokens": 0,
+      "totalTokens": 8815
+    },
+    "2026-12-01": {
+      "calls": 16,
+      "inputTokens": 13320990,
+      "outputTokens": 105930,
+      "cacheReadTokens": 268983,
+      "cacheWriteTokens": 0,
+      "reasoningTokens": 0,
+      "totalTokens": 13695903
+    },
+    "2026-12-02": {
+      "calls": 833,
+      "inputTokens": 9512115,
+      "outputTokens": 517537,
+      "cacheReadTokens": 94279710,
+      "cacheWriteTokens": 0,
+      "reasoningTokens": 0,
+      "totalTokens": 104309362
+    },
+    "2026-12-08": {
+      "calls": 45,
+      "inputTokens": 393708,
+      "outputTokens": 33294,
+      "cacheReadTokens": 3034287,
+      "cacheWriteTokens": 0,
+      "reasoningTokens": 0,
+      "totalTokens": 3461289
+    },
+    "2026-12-10": {
+      "calls": 463,
+      "inputTokens": 2835236,
+      "outputTokens": 448201,
+      "cacheReadTokens": 65134496,
+      "cacheWriteTokens": 0,
+      "reasoningTokens": 0,
+      "totalTokens": 68417933
+    }
+  },
+  "byHour": {
+    "2026-12-08": {
+      "11": {
+        "calls": 43,
+        "inputTokens": 373891,
+        "outputTokens": 30690,
+        "cacheReadTokens": 2497711,
+        "cacheWriteTokens": 0,
+        "reasoningTokens": 0,
+        "totalTokens": 2902292,
+        "cacheHitRate": 0.8697970679780833
+      },
+      "12": {
+        "calls": 2,
+        "inputTokens": 19817,
+        "outputTokens": 2604,
+        "cacheReadTokens": 536576,
+        "cacheWriteTokens": 0,
+        "reasoningTokens": 0,
+        "totalTokens": 558997,
+        "cacheHitRate": 0.9643830889317443
+      }
+    },
+    "2026-12-10": {
+      "10": {
+        "calls": 26,
+        "inputTokens": 600760,
+        "outputTokens": 13257,
+        "cacheReadTokens": 551648,
+        "cacheWriteTokens": 0,
+        "reasoningTokens": 0,
+        "totalTokens": 1165665,
+        "cacheHitRate": 0.47869157451180483
+      },
+      "11": {
+        "calls": 53,
+        "inputTokens": 336615,
+        "outputTokens": 29979,
+        "cacheReadTokens": 3014784,
+        "cacheWriteTokens": 0,
+        "reasoningTokens": 0,
+        "totalTokens": 3381378,
+        "cacheHitRate": 0.89955985545141
+      },
+      "12": {
+        "calls": 40,
+        "inputTokens": 913397,
+        "outputTokens": 39359,
+        "cacheReadTokens": 4879552,
+        "cacheWriteTokens": 0,
+        "reasoningTokens": 0,
+        "totalTokens": 5832308,
+        "cacheHitRate": 0.8423260760624683
+      },
+      "13": {
+        "calls": 117,
+        "inputTokens": 435361,
+        "outputTokens": 122063,
+        "cacheReadTokens": 18570496,
+        "cacheWriteTokens": 0,
+        "reasoningTokens": 0,
+        "totalTokens": 19127920,
+        "cacheHitRate": 0.9770933244420391
+      },
+      "14": {
+        "calls": 191,
+        "inputTokens": 529787,
+        "outputTokens": 214362,
+        "cacheReadTokens": 28993664,
+        "cacheWriteTokens": 0,
+        "reasoningTokens": 0,
+        "totalTokens": 29737813,
+        "cacheHitRate": 0.982055383701587
+      },
+      "15": {
+        "calls": 36,
+        "inputTokens": 19316,
+        "outputTokens": 29181,
+        "cacheReadTokens": 9124352,
+        "cacheWriteTokens": 0,
+        "reasoningTokens": 0,
+        "totalTokens": 9172849,
+        "cacheHitRate": 0.9978874998523568
+      }
+    }
+  },
+  "byHourModel": {
+    "2026-11-15": {
+      "17": {
+        "happycoding/deepseek-v4.1-flash": {
+          "calls": 1,
+          "inputTokens": 3396,
+          "outputTokens": 2067,
+          "cacheReadTokens": 144768,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 150231,
+          "cacheHitRate": 0.9770794524985826
+        }
+      }
+    },
+    "2026-11-17": {
+      "11": {
+        "happycoding/deepseek-v4.1-flash": {
+          "calls": 1,
+          "inputTokens": 838,
+          "outputTokens": 96,
+          "cacheReadTokens": 11904,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 12838,
+          "cacheHitRate": 0.934233244388636
+        }
+      }
+    },
+    "2026-11-19": {
+      "17": {
+        "ultrarouter/deepseek-v4.1-flash": {
+          "calls": 1,
+          "inputTokens": 6775,
+          "outputTokens": 525,
+          "cacheReadTokens": 34304,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 41604,
+          "cacheHitRate": 0.8350738820321819
+        }
+      }
+    },
+    "2026-10-13": {
+      "14": {
+        "deepseek-v4.1-flash": {
+          "calls": 1,
+          "inputTokens": 917,
+          "outputTokens": 95,
+          "cacheReadTokens": 256,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 1268,
+          "cacheHitRate": 0.21824381926683717
+        }
+      }
+    },
+    "2026-11-16": {
+      "16": {
+        "ultrarouter/gpt-6.1-sol": {
+          "calls": 1,
+          "inputTokens": 111,
+          "outputTokens": 297,
+          "cacheReadTokens": 11008,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 11416,
+          "cacheHitRate": 0.990017087867614
+        }
+      }
+    },
+    "2026-11-20": {
+      "14": {
+        "xingchiapi/gpt-6.1-sol": {
+          "calls": 1,
+          "inputTokens": 3,
+          "outputTokens": 137,
+          "cacheReadTokens": 26780,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 26920,
+          "cacheHitRate": 0.9998879886495164
+        }
+      }
+    },
+    "2026-11-13": {
+      "14": {
+        "happycoding/deepseek-v4.1-flash": {
+          "calls": 1,
+          "inputTokens": 6053,
+          "outputTokens": 35239,
+          "cacheReadTokens": 127616,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 168908,
+          "cacheHitRate": 0.9547165012082084
+        }
+      }
+    },
+    "2026-12-08": {
+      "11": {
+        "gpt-6.1-sol": {
+          "calls": 19,
+          "inputTokens": 114896,
+          "outputTokens": 6864,
+          "cacheReadTokens": 302511,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 424271,
+          "cacheHitRate": 0.7247386843057256
+        },
+        "deepseek-v4.1-flash": {
+          "calls": 24,
+          "inputTokens": 258995,
+          "outputTokens": 23826,
+          "cacheReadTokens": 2195200,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 2478021,
+          "cacheHitRate": 0.894468450958461
+        }
+      },
+      "12": {
+        "deepseek-v4.1-flash": {
+          "calls": 2,
+          "inputTokens": 19817,
+          "outputTokens": 2604,
+          "cacheReadTokens": 536576,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 558997,
+          "cacheHitRate": 0.9643830889317443
+        }
+      }
+    },
+    "2026-12-10": {
+      "10": {
+        "gpt-6.1-sol": {
+          "calls": 26,
+          "inputTokens": 600760,
+          "outputTokens": 13257,
+          "cacheReadTokens": 551648,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 1165665,
+          "cacheHitRate": 0.47869157451180483
+        }
+      },
+      "11": {
+        "deepseek-v4.1-flash": {
+          "calls": 53,
+          "inputTokens": 336615,
+          "outputTokens": 29979,
+          "cacheReadTokens": 3014784,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 3381378,
+          "cacheHitRate": 0.89955985545141
+        }
+      },
+      "12": {
+        "deepseek-v4.1-flash": {
+          "calls": 40,
+          "inputTokens": 913397,
+          "outputTokens": 39359,
+          "cacheReadTokens": 4879552,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 5832308,
+          "cacheHitRate": 0.8423260760624683
+        }
+      },
+      "13": {
+        "deepseek-v4.1-flash": {
+          "calls": 117,
+          "inputTokens": 435361,
+          "outputTokens": 122063,
+          "cacheReadTokens": 18570496,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 19127920,
+          "cacheHitRate": 0.9770933244420391
+        }
+      },
+      "14": {
+        "deepseek-v4.1-flash": {
+          "calls": 191,
+          "inputTokens": 529787,
+          "outputTokens": 214362,
+          "cacheReadTokens": 28993664,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 29737813,
+          "cacheHitRate": 0.982055383701587
+        }
+      },
+      "15": {
+        "deepseek-v4.1-flash": {
+          "calls": 36,
+          "inputTokens": 19316,
+          "outputTokens": 29181,
+          "cacheReadTokens": 9124352,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 9172849,
+          "cacheHitRate": 0.9978874998523568
+        }
+      }
+    }
+  },
+  "byModelDay": {
+    "deepseek-v4.1-flash": {
+      "2026-10-13": {
+        "calls": 1,
+        "inputTokens": 917,
+        "outputTokens": 95,
+        "cacheReadTokens": 256,
+        "cacheWriteTokens": 0,
+        "reasoningTokens": 0,
+        "totalTokens": 1268,
+        "cacheHitRate": 0.21824381926683717
+      },
+      "2026-11-22": {
+        "calls": 346,
+        "inputTokens": 557261,
+        "outputTokens": 489269,
+        "cacheReadTokens": 48094976,
+        "cacheWriteTokens": 0,
+        "reasoningTokens": 0,
+        "totalTokens": 49141506,
+        "cacheHitRate": 0.9885460354063473
+      },
+      "2026-11-23": {
+        "calls": 272,
+        "inputTokens": 1302309,
+        "outputTokens": 379296,
+        "cacheReadTokens": 54296064,
+        "cacheWriteTokens": 0,
+        "reasoningTokens": 0,
+        "totalTokens": 55977669,
+        "cacheHitRate": 0.9765764908264492
+      },
+      "2026-11-24": {
+        "calls": 65,
+        "inputTokens": 119434,
+        "outputTokens": 125888,
+        "cacheReadTokens": 2550144,
+        "cacheWriteTokens": 0,
+        "reasoningTokens": 0,
+        "totalTokens": 2795466,
+        "cacheHitRate": 0.955261093700952
+      },
+      "2026-12-02": {
+        "calls": 135,
+        "inputTokens": 236399,
+        "outputTokens": 122792,
+        "cacheReadTokens": 16143104,
+        "cacheWriteTokens": 0,
+        "reasoningTokens": 0,
+        "totalTokens": 16502295,
+        "cacheHitRate": 0.9855673887052617
+      },
+      "2026-12-08": {
+        "calls": 26,
+        "inputTokens": 278812,
+        "outputTokens": 26430,
+        "cacheReadTokens": 2731776,
+        "cacheWriteTokens": 0,
+        "reasoningTokens": 0,
+        "totalTokens": 3037018,
+        "cacheHitRate": 0.9073895199210253
+      },
+      "2026-12-10": {
+        "calls": 437,
+        "inputTokens": 2234476,
+        "outputTokens": 434944,
+        "cacheReadTokens": 64582848,
+        "cacheWriteTokens": 0,
+        "reasoningTokens": 0,
+        "totalTokens": 67252268,
+        "cacheHitRate": 0.9665584332590152
+      }
+    },
+    "happycoding/deepseek-v4.1-flash": {
+      "2026-11-13": {
+        "calls": 79,
+        "inputTokens": 288897,
+        "outputTokens": 209274,
+        "cacheReadTokens": 4381824,
+        "cacheWriteTokens": 0,
+        "reasoningTokens": 0,
+        "totalTokens": 4879995,
+        "cacheHitRate": 0.9381472367970598
+      },
+      "2026-11-15": {
+        "calls": 28,
+        "inputTokens": 121924,
+        "outputTokens": 32931,
+        "cacheReadTokens": 2160256,
+        "cacheWriteTokens": 0,
+        "reasoningTokens": 0,
+        "totalTokens": 2315111,
+        "cacheHitRate": 0.9465756425873507
+      },
+      "2026-11-16": {
+        "calls": 190,
+        "inputTokens": 225015,
+        "outputTokens": 168287,
+        "cacheReadTokens": 25897472,
+        "cacheWriteTokens": 0,
+        "reasoningTokens": 0,
+        "totalTokens": 26290774,
+        "cacheHitRate": 0.9913861570684293
+      },
+      "2026-11-17": {
+        "calls": 5,
+        "inputTokens": 11858,
+        "outputTokens": 1528,
+        "cacheReadTokens": 45440,
+        "cacheWriteTokens": 0,
+        "reasoningTokens": 0,
+        "totalTokens": 58826,
+        "cacheHitRate": 0.7930468777269712
+      },
+      "2026-11-19": {
+        "calls": 4,
+        "inputTokens": 1367,
+        "outputTokens": 1433,
+        "cacheReadTokens": 42880,
+        "cacheWriteTokens": 0,
+        "reasoningTokens": 0,
+        "totalTokens": 45680,
+        "cacheHitRate": 0.9691052500734513
+      },
+      "2026-11-20": {
+        "calls": 1,
+        "inputTokens": 97,
+        "outputTokens": 29,
+        "cacheReadTokens": 10240,
+        "cacheWriteTokens": 0,
+        "reasoningTokens": 0,
+        "totalTokens": 10366,
+        "cacheHitRate": 0.9906162329495986
+      },
+      "2026-11-21": {
+        "calls": 1,
+        "inputTokens": 97,
+        "outputTokens": 116,
+        "cacheReadTokens": 10240,
+        "cacheWriteTokens": 0,
+        "reasoningTokens": 0,
+        "totalTokens": 10453,
+        "cacheHitRate": 0.9906162329495986
+      },
+      "2026-11-22": {
+        "calls": 39,
+        "inputTokens": 61399,
+        "outputTokens": 28770,
+        "cacheReadTokens": 1254912,
+        "cacheWriteTokens": 0,
+        "reasoningTokens": 0,
+        "totalTokens": 1345081,
+        "cacheHitRate": 0.9533552481138576
+      },
+      "2026-12-02": {
+        "calls": 2,
+        "inputTokens": 115,
+        "outputTokens": 130,
+        "cacheReadTokens": 11392,
+        "cacheWriteTokens": 0,
+        "reasoningTokens": 0,
+        "totalTokens": 11637,
+        "cacheHitRate": 0.9900060832536717
+      }
+    },
+    "ultrarouter/gpt-6.1-sol": {
+      "2026-11-16": {
+        "calls": 11,
+        "inputTokens": 55953,
+        "outputTokens": 3262,
+        "cacheReadTokens": 45952,
+        "cacheWriteTokens": 0,
+        "reasoningTokens": 0,
+        "totalTokens": 105167,
+        "cacheHitRate": 0.45092978754722535
+      }
+    },
+    "ultrarouter/deepseek-v4.1-flash": {
+      "2026-11-16": {
+        "calls": 2,
+        "inputTokens": 20662,
+        "outputTokens": 312,
+        "cacheReadTokens": 0,
+        "cacheWriteTokens": 0,
+        "reasoningTokens": 0,
+        "totalTokens": 20974,
+        "cacheHitRate": 0
+      },
+      "2026-11-19": {
+        "calls": 18,
+        "inputTokens": 42295,
+        "outputTokens": 8157,
+        "cacheReadTokens": 289408,
+        "cacheWriteTokens": 0,
+        "reasoningTokens": 0,
+        "totalTokens": 339860,
+        "cacheHitRate": 0.8724913552183731
+      }
+    },
+    "xingchiapi/gpt-6.1-sol": {
+      "2026-11-20": {
+        "calls": 11,
+        "inputTokens": 46192,
+        "outputTokens": 3835,
+        "cacheReadTokens": 103177,
+        "cacheWriteTokens": 0,
+        "reasoningTokens": 0,
+        "totalTokens": 153204,
+        "cacheHitRate": 0.6907524318968461
+      },
+      "2026-11-21": {
+        "calls": 7,
+        "inputTokens": 6775,
+        "outputTokens": 1107,
+        "cacheReadTokens": 51762,
+        "cacheWriteTokens": 0,
+        "reasoningTokens": 0,
+        "totalTokens": 59644,
+        "cacheHitRate": 0.8842612364829082
+      }
+    },
+    "gpt-6.1-sol": {
+      "2026-11-20": {
+        "calls": 22,
+        "inputTokens": 308303,
+        "outputTokens": 31486,
+        "cacheReadTokens": 655333,
+        "cacheWriteTokens": 0,
+        "reasoningTokens": 0,
+        "totalTokens": 995122,
+        "cacheHitRate": 0.6800628037972845
+      },
+      "2026-11-21": {
+        "calls": 137,
+        "inputTokens": 896958,
+        "outputTokens": 85848,
+        "cacheReadTokens": 8585669,
+        "cacheWriteTokens": 0,
+        "reasoningTokens": 0,
+        "totalTokens": 9568475,
+        "cacheHitRate": 0.90541038891438
+      },
+      "2026-11-22": {
+        "calls": 1,
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cacheReadTokens": 0,
+        "cacheWriteTokens": 0,
+        "reasoningTokens": 0,
+        "totalTokens": 0,
+        "cacheHitRate": 0
+      },
+      "2026-11-28": {
+        "calls": 2,
+        "inputTokens": 8614,
+        "outputTokens": 183,
+        "cacheReadTokens": 18,
+        "cacheWriteTokens": 0,
+        "reasoningTokens": 0,
+        "totalTokens": 8815,
+        "cacheHitRate": 0.0020852641334569047
+      },
+      "2026-12-01": {
+        "calls": 16,
+        "inputTokens": 13320990,
+        "outputTokens": 105930,
+        "cacheReadTokens": 268983,
+        "cacheWriteTokens": 0,
+        "reasoningTokens": 0,
+        "totalTokens": 13695903,
+        "cacheHitRate": 0.0197927545551415
+      },
+      "2026-12-02": {
+        "calls": 696,
+        "inputTokens": 9275601,
+        "outputTokens": 394615,
+        "cacheReadTokens": 78125214,
+        "cacheWriteTokens": 0,
+        "reasoningTokens": 0,
+        "totalTokens": 87795430,
+        "cacheHitRate": 0.8938728317350358
+      },
+      "2026-12-08": {
+        "calls": 19,
+        "inputTokens": 114896,
+        "outputTokens": 6864,
+        "cacheReadTokens": 302511,
+        "cacheWriteTokens": 0,
+        "reasoningTokens": 0,
+        "totalTokens": 424271,
+        "cacheHitRate": 0.7247386843057256
+      },
+      "2026-12-10": {
+        "calls": 26,
+        "inputTokens": 600760,
+        "outputTokens": 13257,
+        "cacheReadTokens": 551648,
+        "cacheWriteTokens": 0,
+        "reasoningTokens": 0,
+        "totalTokens": 1165665,
+        "cacheHitRate": 0.47869157451180483
+      }
+    },
+    "gpt-6-astra": {
+      "2026-11-28": {
+        "calls": 1,
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cacheReadTokens": 0,
+        "cacheWriteTokens": 0,
+        "reasoningTokens": 0,
+        "totalTokens": 0,
+        "cacheHitRate": 0
+      }
+    }
+  },
+  "modelTrend": {
+    "days": [
+      "2026-10-13",
+      "2026-11-13",
+      "2026-11-15",
+      "2026-11-16",
+      "2026-11-17",
+      "2026-11-19",
+      "2026-11-20",
+      "2026-11-21",
+      "2026-11-22",
+      "2026-11-23",
+      "2026-11-24",
+      "2026-11-28",
+      "2026-12-01",
+      "2026-12-02",
+      "2026-12-08",
+      "2026-12-10"
+    ],
+    "series": [
+      {
+        "key": "deepseek-v4.1-flash",
+        "label": "deepseek-v4.1-flash",
+        "values": {
+          "2026-10-13": 1268,
+          "2026-11-13": 0,
+          "2026-11-15": 0,
+          "2026-11-16": 0,
+          "2026-11-17": 0,
+          "2026-11-19": 0,
+          "2026-11-20": 0,
+          "2026-11-21": 0,
+          "2026-11-22": 49141506,
+          "2026-11-23": 55977669,
+          "2026-11-24": 2795466,
+          "2026-11-28": 0,
+          "2026-12-01": 0,
+          "2026-12-02": 16502295,
+          "2026-12-08": 3037018,
+          "2026-12-10": 67252268
+        }
+      },
+      {
+        "key": "gpt-6.1-sol",
+        "label": "gpt-6.1-sol",
+        "values": {
+          "2026-10-13": 0,
+          "2026-11-13": 0,
+          "2026-11-15": 0,
+          "2026-11-16": 0,
+          "2026-11-17": 0,
+          "2026-11-19": 0,
+          "2026-11-20": 995122,
+          "2026-11-21": 9568475,
+          "2026-11-22": 0,
+          "2026-11-23": 0,
+          "2026-11-24": 0,
+          "2026-11-28": 8815,
+          "2026-12-01": 13695903,
+          "2026-12-02": 87795430,
+          "2026-12-08": 424271,
+          "2026-12-10": 1165665
+        }
+      },
+      {
+        "key": "happycoding/deepseek-v4.1-flash",
+        "label": "happycoding/deepseek-v4.1-flash",
+        "values": {
+          "2026-10-13": 0,
+          "2026-11-13": 4879995,
+          "2026-11-15": 2315111,
+          "2026-11-16": 26290774,
+          "2026-11-17": 58826,
+          "2026-11-19": 45680,
+          "2026-11-20": 10366,
+          "2026-11-21": 10453,
+          "2026-11-22": 1345081,
+          "2026-11-23": 0,
+          "2026-11-24": 0,
+          "2026-11-28": 0,
+          "2026-12-01": 0,
+          "2026-12-02": 11637,
+          "2026-12-08": 0,
+          "2026-12-10": 0
+        }
+      },
+      {
+        "key": "ultrarouter/deepseek-v4.1-flash",
+        "label": "ultrarouter/deepseek-v4.1-flash",
+        "values": {
+          "2026-10-13": 0,
+          "2026-11-13": 0,
+          "2026-11-15": 0,
+          "2026-11-16": 20974,
+          "2026-11-17": 0,
+          "2026-11-19": 339860,
+          "2026-11-20": 0,
+          "2026-11-21": 0,
+          "2026-11-22": 0,
+          "2026-11-23": 0,
+          "2026-11-24": 0,
+          "2026-11-28": 0,
+          "2026-12-01": 0,
+          "2026-12-02": 0,
+          "2026-12-08": 0,
+          "2026-12-10": 0
+        }
+      },
+      {
+        "key": "xingchiapi/gpt-6.1-sol",
+        "label": "xingchiapi/gpt-6.1-sol",
+        "values": {
+          "2026-10-13": 0,
+          "2026-11-13": 0,
+          "2026-11-15": 0,
+          "2026-11-16": 0,
+          "2026-11-17": 0,
+          "2026-11-19": 0,
+          "2026-11-20": 153204,
+          "2026-11-21": 59644,
+          "2026-11-22": 0,
+          "2026-11-23": 0,
+          "2026-11-24": 0,
+          "2026-11-28": 0,
+          "2026-12-01": 0,
+          "2026-12-02": 0,
+          "2026-12-08": 0,
+          "2026-12-10": 0
+        }
+      },
+      {
+        "key": "ultrarouter/gpt-6.1-sol",
+        "label": "ultrarouter/gpt-6.1-sol",
+        "values": {
+          "2026-10-13": 0,
+          "2026-11-13": 0,
+          "2026-11-15": 0,
+          "2026-11-16": 105167,
+          "2026-11-17": 0,
+          "2026-11-19": 0,
+          "2026-11-20": 0,
+          "2026-11-21": 0,
+          "2026-11-22": 0,
+          "2026-11-23": 0,
+          "2026-11-24": 0,
+          "2026-11-28": 0,
+          "2026-12-01": 0,
+          "2026-12-02": 0,
+          "2026-12-08": 0,
+          "2026-12-10": 0
+        }
+      },
+      {
+        "key": "__rest__",
+        "label": "rest",
+        "values": {
+          "2026-10-13": 0,
+          "2026-11-13": 0,
+          "2026-11-15": 0,
+          "2026-11-16": 0,
+          "2026-11-17": 0,
+          "2026-11-19": 0,
+          "2026-11-20": 0,
+          "2026-11-21": 0,
+          "2026-11-22": 0,
+          "2026-11-23": 0,
+          "2026-11-24": 0,
+          "2026-11-28": 0,
+          "2026-12-01": 0,
+          "2026-12-02": 0,
+          "2026-12-08": 0,
+          "2026-12-10": 0
+        }
+      }
+    ]
+  },
+  "byProvider": {
+    "happ": {
+      "calls": 398,
+      "inputTokens": 882646,
+      "outputTokens": 459171,
+      "cacheReadTokens": 34304955,
+      "cacheWriteTokens": 0,
+      "reasoningTokens": 0,
+      "totalTokens": 35646772
+    },
+    "xc": {
+      "calls": 919,
+      "inputTokens": 24526122,
+      "outputTokens": 638183,
+      "cacheReadTokens": 88489376,
+      "cacheWriteTokens": 0,
+      "reasoningTokens": 0,
+      "totalTokens": 113653681
+    },
+    "deepseek-official": {
+      "calls": 1,
+      "inputTokens": 917,
+      "outputTokens": 95,
+      "cacheReadTokens": 256,
+      "cacheWriteTokens": 0,
+      "reasoningTokens": 0,
+      "totalTokens": 1268
+    },
+    "yang773": {
+      "calls": 683,
+      "inputTokens": 1979004,
+      "outputTokens": 994453,
+      "cacheReadTokens": 104941184,
+      "cacheWriteTokens": 0,
+      "reasoningTokens": 0,
+      "totalTokens": 107914641
+    },
+    "xingchi-as": {
+      "calls": 1,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "cacheReadTokens": 0,
+      "cacheWriteTokens": 0,
+      "reasoningTokens": 0,
+      "totalTokens": 0
+    },
+    "yang-3": {
+      "calls": 256,
+      "inputTokens": 1959467,
+      "outputTokens": 218755,
+      "cacheReadTokens": 26963264,
+      "cacheWriteTokens": 0,
+      "reasoningTokens": 0,
+      "totalTokens": 29141486
+    },
+    "y": {
+      "calls": 342,
+      "inputTokens": 790220,
+      "outputTokens": 365411,
+      "cacheReadTokens": 56494464,
+      "cacheWriteTokens": 0,
+      "reasoningTokens": 0,
+      "totalTokens": 57650095
+    }
+  },
+  "byProviderKind": {
+    "unknown": {
+      "calls": 2600,
+      "inputTokens": 30138376,
+      "outputTokens": 2676068,
+      "cacheReadTokens": 311193499,
+      "cacheWriteTokens": 0,
+      "reasoningTokens": 0,
+      "totalTokens": 344007943,
+      "cacheHitRate": 0.9117035993195771
+    }
+  },
+  "providerKinds": {
+    "deepseek-official": "unknown",
+    "deepseek-account": "unknown",
+    "amazon-bedrock": "apikey",
+    "ant-ling": "apikey",
+    "anthropic": "balance",
+    "azure": "apikey",
+    "baseten": "apikey",
+    "cerebras": "apikey",
+    "cloudflare-ai-gateway": "apikey",
+    "cloudflare-workers-ai": "apikey",
+    "deepseek": "apikey",
+    "fireworks": "apikey",
+    "github-copilot": "balance",
+    "google": "apikey",
+    "google-vertex": "apikey",
+    "groq": "apikey",
+    "huggingface": "apikey",
+    "kimi-coding": "balance",
+    "meta": "balance",
+    "minimax": "apikey",
+    "minimax-cn": "apikey",
+    "mistral": "apikey",
+    "moonshotai": "apikey",
+    "moonshotai-cn": "apikey",
+    "nvidia": "apikey",
+    "openai": "balance",
+    "openai-codex": "balance",
+    "opencode": "apikey",
+    "opencode-go": "apikey",
+    "openrouter": "balance",
+    "qwen-token-plan": "apikey",
+    "qwen-token-plan-cn": "apikey",
+    "qwen-token-plan-individual": "apikey",
+    "radius": "balance",
+    "together": "apikey",
+    "vercel-ai-gateway": "apikey",
+    "xai": "balance",
+    "xiaomi": "apikey",
+    "xiaomi-token-plan-ams": "apikey",
+    "xiaomi-token-plan-cn": "apikey",
+    "xiaomi-token-plan-sgp": "apikey",
+    "zai": "apikey",
+    "zai-coding-cn": "apikey",
+    "happ": "unknown",
+    "xc": "unknown",
+    "yang773": "unknown",
+    "xingchi-as": "unknown",
+    "yang-3": "unknown",
+    "y": "unknown"
+  },
+  "byModel": {
+    "happ/ultrarouter/gpt-6.1-sol": {
+      "calls": 11,
+      "inputTokens": 55953,
+      "outputTokens": 3262,
+      "cacheReadTokens": 45952,
+      "cacheWriteTokens": 0,
+      "reasoningTokens": 0,
+      "totalTokens": 105167
+    },
+    "xc/gpt-6.1-sol": {
+      "calls": 919,
+      "inputTokens": 24526122,
+      "outputTokens": 638183,
+      "cacheReadTokens": 88489376,
+      "cacheWriteTokens": 0,
+      "reasoningTokens": 0,
+      "totalTokens": 113653681
+    },
+    "happ/happycoding/deepseek-v4.1-flash": {
+      "calls": 349,
+      "inputTokens": 710769,
+      "outputTokens": 442498,
+      "cacheReadTokens": 33814656,
+      "cacheWriteTokens": 0,
+      "reasoningTokens": 0,
+      "totalTokens": 34967923
+    },
+    "happ/xingchiapi/gpt-6.1-sol": {
+      "calls": 18,
+      "inputTokens": 52967,
+      "outputTokens": 4942,
+      "cacheReadTokens": 154939,
+      "cacheWriteTokens": 0,
+      "reasoningTokens": 0,
+      "totalTokens": 212848
+    },
+    "happ/ultrarouter/deepseek-v4.1-flash": {
+      "calls": 20,
+      "inputTokens": 62957,
+      "outputTokens": 8469,
+      "cacheReadTokens": 289408,
+      "cacheWriteTokens": 0,
+      "reasoningTokens": 0,
+      "totalTokens": 360834
+    },
+    "deepseek-official/deepseek-v4.1-flash": {
+      "calls": 1,
+      "inputTokens": 917,
+      "outputTokens": 95,
+      "cacheReadTokens": 256,
+      "cacheWriteTokens": 0,
+      "reasoningTokens": 0,
+      "totalTokens": 1268
+    },
+    "yang773/deepseek-v4.1-flash": {
+      "calls": 683,
+      "inputTokens": 1979004,
+      "outputTokens": 994453,
+      "cacheReadTokens": 104941184,
+      "cacheWriteTokens": 0,
+      "reasoningTokens": 0,
+      "totalTokens": 107914641
+    },
+    "xingchi-as/gpt-6-astra": {
+      "calls": 1,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "cacheReadTokens": 0,
+      "cacheWriteTokens": 0,
+      "reasoningTokens": 0,
+      "totalTokens": 0
+    },
+    "yang-3/deepseek-v4.1-flash": {
+      "calls": 256,
+      "inputTokens": 1959467,
+      "outputTokens": 218755,
+      "cacheReadTokens": 26963264,
+      "cacheWriteTokens": 0,
+      "reasoningTokens": 0,
+      "totalTokens": 29141486
+    },
+    "y/deepseek-v4.1-flash": {
+      "calls": 342,
+      "inputTokens": 790220,
+      "outputTokens": 365411,
+      "cacheReadTokens": 56494464,
+      "cacheWriteTokens": 0,
+      "reasoningTokens": 0,
+      "totalTokens": 57650095
+    }
+  },
+  "modelCatalog": {},
+  "modelAliases": {},
+  "cost": {
+    "totalUsd": 629.564690187888,
+    "byDay": {
+      "2026-11-16": 0,
+      "2026-11-21": 2.6745083905095,
+      "2026-11-19": 0,
+      "2026-11-15": 0,
+      "2026-11-20": 0.9331538101415,
+      "2026-11-17": 0,
+      "2026-11-13": 0,
+      "2026-10-13": 0.00130212,
+      "2026-11-22": 173.81182599999997,
+      "2026-11-23": 335.594888,
+      "2026-11-24": 54.439235999999994,
+      "2026-11-28": 0.019058046359000002,
+      "2026-12-01": 27.7019727657165,
+      "2026-12-02": 23.848281688657,
+      "2026-12-08": 1.1365816370805,
+      "2026-12-10": 9.403881729424
+    },
+    "byDayModel": {
+      "2026-11-16": {
+        "happ/ultrarouter/gpt-6.1-sol": {
+          "usd": 0,
+          "priced": false,
+          "tokens": 105167
+        },
+        "happ/happycoding/deepseek-v4.1-flash": {
+          "usd": 0,
+          "priced": false,
+          "tokens": 26290774
+        },
+        "happ/ultrarouter/deepseek-v4.1-flash": {
+          "usd": 0,
+          "priced": false,
+          "tokens": 20974
+        }
+      },
+      "2026-11-21": {
+        "xc/gpt-6.1-sol": {
+          "usd": 2.6745083905095,
+          "priced": true,
+          "tokens": 9568475
+        },
+        "happ/happycoding/deepseek-v4.1-flash": {
+          "usd": 0,
+          "priced": false,
+          "tokens": 10453
+        },
+        "happ/xingchiapi/gpt-6.1-sol": {
+          "usd": 0,
+          "priced": false,
+          "tokens": 59644
+        }
+      },
+      "2026-11-19": {
+        "happ/happycoding/deepseek-v4.1-flash": {
+          "usd": 0,
+          "priced": false,
+          "tokens": 45680
+        },
+        "happ/ultrarouter/deepseek-v4.1-flash": {
+          "usd": 0,
+          "priced": false,
+          "tokens": 339860
+        }
+      },
+      "2026-11-15": {
+        "happ/happycoding/deepseek-v4.1-flash": {
+          "usd": 0,
+          "priced": false,
+          "tokens": 2315111
+        }
+      },
+      "2026-11-20": {
+        "happ/xingchiapi/gpt-6.1-sol": {
+          "usd": 0,
+          "priced": false,
+          "tokens": 153204
+        },
+        "xc/gpt-6.1-sol": {
+          "usd": 0.9331538101415,
+          "priced": true,
+          "tokens": 995122
+        },
+        "happ/happycoding/deepseek-v4.1-flash": {
+          "usd": 0,
+          "priced": false,
+          "tokens": 10366
+        }
+      },
+      "2026-11-17": {
+        "happ/happycoding/deepseek-v4.1-flash": {
+          "usd": 0,
+          "priced": false,
+          "tokens": 58826
+        }
+      },
+      "2026-11-13": {
+        "happ/happycoding/deepseek-v4.1-flash": {
+          "usd": 0,
+          "priced": false,
+          "tokens": 4879995
+        }
+      },
+      "2026-10-13": {
+        "deepseek-official/deepseek-v4.1-flash": {
+          "usd": 0.00130212,
+          "priced": true,
+          "tokens": 1268
+        }
+      },
+      "2026-11-22": {
+        "happ/happycoding/deepseek-v4.1-flash": {
+          "usd": 0,
+          "priced": false,
+          "tokens": 1345081
+        },
+        "yang773/deepseek-v4.1-flash": {
+          "usd": 173.81182599999997,
+          "priced": true,
+          "tokens": 49141506
+        },
+        "xc/gpt-6.1-sol": {
+          "usd": 0,
+          "priced": true,
+          "tokens": 0
+        }
+      },
+      "2026-11-23": {
+        "yang773/deepseek-v4.1-flash": {
+          "usd": 335.594888,
+          "priced": true,
+          "tokens": 55977669
+        }
+      },
+      "2026-11-24": {
+        "yang773/deepseek-v4.1-flash": {
+          "usd": 54.439235999999994,
+          "priced": true,
+          "tokens": 2795466
+        }
+      },
+      "2026-11-28": {
+        "xingchi-as/gpt-6-astra": {
+          "usd": 0,
+          "priced": false,
+          "tokens": 0
+        },
+        "xc/gpt-6.1-sol": {
+          "usd": 0.019058046359000002,
+          "priced": true,
+          "tokens": 8815
+        }
+      },
+      "2026-12-01": {
+        "xc/gpt-6.1-sol": {
+          "usd": 27.7019727657165,
+          "priced": true,
+          "tokens": 13695903
+        }
+      },
+      "2026-12-02": {
+        "xc/gpt-6.1-sol": {
+          "usd": 22.698563488657,
+          "priced": true,
+          "tokens": 87795430
+        },
+        "happ/happycoding/deepseek-v4.1-flash": {
+          "usd": 0,
+          "priced": false,
+          "tokens": 11637
+        },
+        "yang-3/deepseek-v4.1-flash": {
+          "usd": 1.1497182,
+          "priced": true,
+          "tokens": 16502295
+        }
+      },
+      "2026-12-08": {
+        "xc/gpt-6.1-sol": {
+          "usd": 0.2992111170805,
+          "priced": true,
+          "tokens": 424271
+        },
+        "yang-3/deepseek-v4.1-flash": {
+          "usd": 0.8373705199999999,
+          "priced": true,
+          "tokens": 3037018
+        }
+      },
+      "2026-12-10": {
+        "xc/gpt-6.1-sol": {
+          "usd": 1.335510769424,
+          "priced": true,
+          "tokens": 1165665
+        },
+        "yang-3/deepseek-v4.1-flash": {
+          "usd": 2.4009823599999995,
+          "priced": true,
+          "tokens": 9602173
+        },
+        "y/deepseek-v4.1-flash": {
+          "usd": 5.6673886,
+          "priced": true,
+          "tokens": 57650095
+        }
+      }
+    },
+    "byModel": {
+      "happ/ultrarouter/gpt-6.1-sol": {
+        "usd": 0,
+        "priced": false,
+        "multiplier": 1
+      },
+      "xc/gpt-6.1-sol": {
+        "usd": 55.661978387888,
+        "priced": true,
+        "inputPerM": 2,
+        "outputPerM": 10,
+        "cacheReadPerM": 0.0025755,
+        "cacheWritePerM": 2,
+        "matchedName": "gpt-6.1-sol",
+        "priceSource": "manual",
+        "priceScope": "model",
+        "multiplier": 1
+      },
+      "happ/happycoding/deepseek-v4.1-flash": {
+        "usd": 0,
+        "priced": false,
+        "multiplier": 1
+      },
+      "happ/xingchiapi/gpt-6.1-sol": {
+        "usd": 0,
+        "priced": false,
+        "multiplier": 1
+      },
+      "happ/ultrarouter/deepseek-v4.1-flash": {
+        "usd": 0,
+        "priced": false,
+        "multiplier": 1
+      },
+      "deepseek-official/deepseek-v4.1-flash": {
+        "usd": 0.00130212,
+        "priced": true,
+        "inputPerM": 1,
+        "outputPerM": 4,
+        "cacheReadPerM": 0.02,
+        "cacheWritePerM": 1,
+        "matchedName": "deepseek-v4.1-flash",
+        "priceSource": "manual",
+        "priceScope": "model",
+        "multiplier": 1,
+        "offPeak": {
+          "inputPerM": 2,
+          "outputPerM": 8,
+          "cacheReadPerM": 0.04
+        },
+        "offPeakTokens": 0
+      },
+      "yang773/deepseek-v4.1-flash": {
+        "usd": 563.84595,
+        "priced": true,
+        "inputPerM": 1,
+        "outputPerM": 4,
+        "cacheReadPerM": 0.02,
+        "cacheWritePerM": 1,
+        "matchedName": "deepseek-v4.1-flash",
+        "priceSource": "manual",
+        "priceScope": "model",
+        "multiplier": 50,
+        "offPeak": {
+          "inputPerM": 2,
+          "outputPerM": 8,
+          "cacheReadPerM": 0.04
+        },
+        "offPeakTokens": 36614564
+      },
+      "xingchi-as/gpt-6-astra": {
+        "usd": 0,
+        "priced": false,
+        "multiplier": 1
+      },
+      "yang-3/deepseek-v4.1-flash": {
+        "usd": 4.38807108,
+        "priced": true,
+        "inputPerM": 1,
+        "outputPerM": 4,
+        "cacheReadPerM": 0.02,
+        "cacheWritePerM": 1,
+        "matchedName": "deepseek-v4.1-flash",
+        "priceSource": "manual",
+        "priceScope": "model",
+        "multiplier": 1,
+        "offPeak": {
+          "inputPerM": 2,
+          "outputPerM": 8,
+          "cacheReadPerM": 0.04
+        },
+        "offPeakTokens": 8094967
+      },
+      "y/deepseek-v4.1-flash": {
+        "usd": 5.6673886,
+        "priced": true,
+        "inputPerM": 1,
+        "outputPerM": 4,
+        "cacheReadPerM": 0.02,
+        "cacheWritePerM": 1,
+        "matchedName": "deepseek-v4.1-flash",
+        "priceSource": "manual",
+        "priceScope": "model",
+        "multiplier": 1,
+        "offPeak": {
+          "inputPerM": 2,
+          "outputPerM": 8,
+          "cacheReadPerM": 0.04
+        },
+        "offPeakTokens": 38910662
+      }
+    },
+    "byModelName": {
+      "ultrarouter/gpt-6.1-sol": {
+        "usd": 0,
+        "priced": false
+      },
+      "gpt-6.1-sol": {
+        "usd": 55.661978387888,
+        "priced": true
+      },
+      "happycoding/deepseek-v4.1-flash": {
+        "usd": 0,
+        "priced": false
+      },
+      "xingchiapi/gpt-6.1-sol": {
+        "usd": 0,
+        "priced": false
+      },
+      "ultrarouter/deepseek-v4.1-flash": {
+        "usd": 0,
+        "priced": false
+      },
+      "deepseek-v4.1-flash": {
+        "usd": 573.9027118,
+        "priced": true
+      },
+      "gpt-6-astra": {
+        "usd": 0,
+        "priced": false
+      }
+    },
+    "todayByModel": {
+      "xc/gpt-6.1-sol": {
+        "usd": 1.335510769424,
+        "priced": true,
+        "tokens": 1165665
+      },
+      "yang-3/deepseek-v4.1-flash": {
+        "usd": 2.4009823599999995,
+        "priced": true,
+        "tokens": 9602173
+      },
+      "y/deepseek-v4.1-flash": {
+        "usd": 5.6673886,
+        "priced": true,
+        "tokens": 57650095
+      }
+    },
+    "todayByProvider": {
+      "xc": {
+        "usd": 1.335510769424,
+        "priced": true,
+        "tokens": 1165665
+      },
+      "yang-3": {
+        "usd": 2.4009823599999995,
+        "priced": true,
+        "tokens": 9602173
+      },
+      "y": {
+        "usd": 5.6673886,
+        "priced": true,
+        "tokens": 57650095
+      }
+    },
+    "unpriced": [
+      {
+        "model": "happ/happycoding/deepseek-v4.1-flash",
+        "provider": "happ",
+        "modelName": "happycoding/deepseek-v4.1-flash",
+        "tokens": 34967923
+      },
+      {
+        "model": "happ/ultrarouter/deepseek-v4.1-flash",
+        "provider": "happ",
+        "modelName": "ultrarouter/deepseek-v4.1-flash",
+        "tokens": 360834
+      },
+      {
+        "model": "happ/xingchiapi/gpt-6.1-sol",
+        "provider": "happ",
+        "modelName": "xingchiapi/gpt-6.1-sol",
+        "tokens": 212848
+      },
+      {
+        "model": "happ/ultrarouter/gpt-6.1-sol",
+        "provider": "happ",
+        "modelName": "ultrarouter/gpt-6.1-sol",
+        "tokens": 105167
+      },
+      {
+        "model": "xingchi-as/gpt-6-astra",
+        "provider": "xingchi-as",
+        "modelName": "gpt-6-astra",
+        "tokens": 0
+      }
+    ],
+    "sharedPrice": [
+      {
+        "model": "xc/gpt-6.1-sol",
+        "provider": "xc",
+        "modelName": "gpt-6.1-sol",
+        "tokens": 113653681
+      },
+      {
+        "model": "yang773/deepseek-v4.1-flash",
+        "provider": "yang773",
+        "modelName": "deepseek-v4.1-flash",
+        "tokens": 107914641
+      },
+      {
+        "model": "y/deepseek-v4.1-flash",
+        "provider": "y",
+        "modelName": "deepseek-v4.1-flash",
+        "tokens": 57650095
+      },
+      {
+        "model": "yang-3/deepseek-v4.1-flash",
+        "provider": "yang-3",
+        "modelName": "deepseek-v4.1-flash",
+        "tokens": 29141486
+      },
+      {
+        "model": "deepseek-official/deepseek-v4.1-flash",
+        "provider": "deepseek-official",
+        "modelName": "deepseek-v4.1-flash",
+        "tokens": 1268
+      }
+    ],
+    "fx": {
+      "usdCny": 6.693346,
+      "updatedAt": 1795331017648,
+      "error": ""
+    },
+    "priceBook": {
+      "modelCount": 6,
+      "updatedAt": 0,
+      "usdCny": 6.693346,
+      "fxUpdatedAt": 1795331017648,
+      "error": "",
+      "fxError": "",
+      "overrides": {
+        "deepseek-v4.1-flash": {
+          "input": 1e-06,
+          "output": 4e-06,
+          "cacheRead": 2e-08,
+          "cacheWrite": 1e-06,
+          "offPeak": {
+            "input": 2e-06,
+            "output": 8e-06,
+            "cacheRead": 4e-08,
+            "cacheWrite": 2e-06,
+            "windows": [
+              {
+                "hours_utc": "09:00-12:00",
+                "weekdays": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ]
+              },
+              {
+                "hours_utc": "14:00-18:00",
+                "weekdays": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ]
+              }
+            ],
+            "utcOffsetMinutes": 480,
+            "editorRows": [
+              {
+                "days": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ],
+                "start": "09:00",
+                "end": "12:00",
+                "allDay": false
+              },
+              {
+                "days": [
+                  1,
+                  2,
+                  3,
+                  4,
+                  5
+                ],
+                "start": "14:00",
+                "end": "18:00",
+                "allDay": false
+              }
+            ]
+          }
+        },
+        "gpt-6.1-sol": {
+          "input": 2e-06,
+          "output": 1e-05,
+          "cacheRead": 2.5755e-09,
+          "cacheWrite": 2e-06
+        }
+      },
+      "providerOverrides": {},
+      "multipliers": {
+        "yang773": 50
+      },
+      "aliases": {}
+    }
+  },
+  "performance": {
+    "total": {
+      "ttftMs": 8614.714646464647,
+      "tps": 96.57004927026911,
+      "samples": 1980
+    },
+    "byModel": {
+      "yang773/deepseek-v4.1-flash": {
+        "ttftMs": 4474.1136,
+        "tps": 184.04246506274683,
+        "samples": 625
+      },
+      "xc/gpt-6.1-sol": {
+        "ttftMs": 8764.188405797102,
+        "tps": 55.81249964504318,
+        "samples": 759
+      },
+      "happ/happycoding/deepseek-v4.1-flash": {
+        "ttftMs": 90427,
+        "tps": 283.8427947598253,
+        "samples": 1
+      },
+      "yang-3/deepseek-v4.1-flash": {
+        "ttftMs": 17876.130434782608,
+        "tps": 123.00393772291318,
+        "samples": 253
+      },
+      "y/deepseek-v4.1-flash": {
+        "ttftMs": 8759.377192982456,
+        "tps": 78.7355375747254,
+        "samples": 342
+      }
+    },
+    "byProvider": {
+      "yang773": {
+        "ttftMs": 4474.1136,
+        "tps": 184.04246506274683,
+        "samples": 625
+      },
+      "xc": {
+        "ttftMs": 8764.188405797102,
+        "tps": 55.81249964504318,
+        "samples": 759
+      },
+      "happ": {
+        "ttftMs": 90427,
+        "tps": 283.8427947598253,
+        "samples": 1
+      },
+      "yang-3": {
+        "ttftMs": 17876.130434782608,
+        "tps": 123.00393772291318,
+        "samples": 253
+      },
+      "y": {
+        "ttftMs": 8759.377192982456,
+        "tps": 78.7355375747254,
+        "samples": 342
+      }
+    }
+  },
+  "byDayFacets": {
+    "2026-11-16": {
+      "provider": {
+        "happ": {
+          "calls": 203,
+          "inputTokens": 301630,
+          "outputTokens": 171861,
+          "cacheReadTokens": 25943424,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 26416915
+        }
+      },
+      "project": {
+        "C:\\Users\\29322\\Documents\\deepseek-harness\\default-workspace": {
+          "calls": 203,
+          "inputTokens": 301630,
+          "outputTokens": 171861,
+          "cacheReadTokens": 25943424,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 26416915
+        }
+      },
+      "origin": {
+        "subagent": {
+          "calls": 5,
+          "inputTokens": 42991,
+          "outputTokens": 620,
+          "cacheReadTokens": 0,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 43611
+        },
+        "main": {
+          "calls": 198,
+          "inputTokens": 258639,
+          "outputTokens": 171241,
+          "cacheReadTokens": 25943424,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 26373304
+        }
+      },
+      "account": {
+        "unknown": {
+          "calls": 197,
+          "inputTokens": 288668,
+          "outputTokens": 169219,
+          "cacheReadTokens": 25897472,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 26355359
+        },
+        "fd8e6097-d022-4469-94ab-93f3797bce25": {
+          "calls": 6,
+          "inputTokens": 12962,
+          "outputTokens": 2642,
+          "cacheReadTokens": 45952,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 61556
+        }
+      }
+    },
+    "2026-11-21": {
+      "provider": {
+        "xc": {
+          "calls": 137,
+          "inputTokens": 896958,
+          "outputTokens": 85848,
+          "cacheReadTokens": 8585669,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 9568475
+        },
+        "happ": {
+          "calls": 8,
+          "inputTokens": 6872,
+          "outputTokens": 1223,
+          "cacheReadTokens": 62002,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 70097
+        }
+      },
+      "project": {
+        "C:\\Users\\29322\\Documents\\deepseek-harness\\default-workspace": {
+          "calls": 145,
+          "inputTokens": 903830,
+          "outputTokens": 87071,
+          "cacheReadTokens": 8647671,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 9638572
+        }
+      },
+      "origin": {
+        "subagent": {
+          "calls": 110,
+          "inputTokens": 615416,
+          "outputTokens": 65042,
+          "cacheReadTokens": 5957021,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 6637479
+        },
+        "main": {
+          "calls": 35,
+          "inputTokens": 288414,
+          "outputTokens": 22029,
+          "cacheReadTokens": 2690650,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 3001093
+        }
+      },
+      "account": {
+        "unknown": {
+          "calls": 118,
+          "inputTokens": 622288,
+          "outputTokens": 66265,
+          "cacheReadTokens": 6019023,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 6707576
+        },
+        "fd8e6097-d022-4469-94ab-93f3797bce25": {
+          "calls": 27,
+          "inputTokens": 281542,
+          "outputTokens": 20806,
+          "cacheReadTokens": 2628648,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 2930996
+        }
+      }
+    },
+    "2026-11-19": {
+      "provider": {
+        "happ": {
+          "calls": 22,
+          "inputTokens": 43662,
+          "outputTokens": 9590,
+          "cacheReadTokens": 332288,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 385540
+        }
+      },
+      "project": {
+        "C:\\Users\\29322\\Documents\\deepseek-harness\\default-workspace": {
+          "calls": 22,
+          "inputTokens": 43662,
+          "outputTokens": 9590,
+          "cacheReadTokens": 332288,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 385540
+        }
+      },
+      "origin": {
+        "main": {
+          "calls": 22,
+          "inputTokens": 43662,
+          "outputTokens": 9590,
+          "cacheReadTokens": 332288,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 385540
+        }
+      },
+      "account": {
+        "unknown": {
+          "calls": 22,
+          "inputTokens": 43662,
+          "outputTokens": 9590,
+          "cacheReadTokens": 332288,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 385540
+        }
+      }
+    },
+    "2026-11-15": {
+      "provider": {
+        "happ": {
+          "calls": 28,
+          "inputTokens": 121924,
+          "outputTokens": 32931,
+          "cacheReadTokens": 2160256,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 2315111
+        }
+      },
+      "project": {
+        "C:\\Users\\29322\\Documents\\deepseek-harness\\default-workspace": {
+          "calls": 28,
+          "inputTokens": 121924,
+          "outputTokens": 32931,
+          "cacheReadTokens": 2160256,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 2315111
+        }
+      },
+      "origin": {
+        "main": {
+          "calls": 28,
+          "inputTokens": 121924,
+          "outputTokens": 32931,
+          "cacheReadTokens": 2160256,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 2315111
+        }
+      },
+      "account": {
+        "unknown": {
+          "calls": 28,
+          "inputTokens": 121924,
+          "outputTokens": 32931,
+          "cacheReadTokens": 2160256,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 2315111
+        }
+      }
+    },
+    "2026-11-20": {
+      "provider": {
+        "happ": {
+          "calls": 12,
+          "inputTokens": 46289,
+          "outputTokens": 3864,
+          "cacheReadTokens": 113417,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 163570
+        },
+        "xc": {
+          "calls": 22,
+          "inputTokens": 308303,
+          "outputTokens": 31486,
+          "cacheReadTokens": 655333,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 995122
+        }
+      },
+      "project": {
+        "C:\\Users\\29322\\Documents\\deepseek-harness\\default-workspace": {
+          "calls": 34,
+          "inputTokens": 354592,
+          "outputTokens": 35350,
+          "cacheReadTokens": 768750,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 1158692
+        }
+      },
+      "origin": {
+        "main": {
+          "calls": 34,
+          "inputTokens": 354592,
+          "outputTokens": 35350,
+          "cacheReadTokens": 768750,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 1158692
+        }
+      },
+      "account": {
+        "unknown": {
+          "calls": 31,
+          "inputTokens": 349083,
+          "outputTokens": 34663,
+          "cacheReadTokens": 724830,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 1108576
+        },
+        "fd8e6097-d022-4469-94ab-93f3797bce25": {
+          "calls": 3,
+          "inputTokens": 5509,
+          "outputTokens": 687,
+          "cacheReadTokens": 43920,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 50116
+        }
+      }
+    },
+    "2026-11-17": {
+      "provider": {
+        "happ": {
+          "calls": 5,
+          "inputTokens": 11858,
+          "outputTokens": 1528,
+          "cacheReadTokens": 45440,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 58826
+        }
+      },
+      "project": {
+        "C:\\Users\\29322\\Documents\\deepseek-harness\\default-workspace": {
+          "calls": 5,
+          "inputTokens": 11858,
+          "outputTokens": 1528,
+          "cacheReadTokens": 45440,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 58826
+        }
+      },
+      "origin": {
+        "main": {
+          "calls": 5,
+          "inputTokens": 11858,
+          "outputTokens": 1528,
+          "cacheReadTokens": 45440,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 58826
+        }
+      },
+      "account": {
+        "unknown": {
+          "calls": 5,
+          "inputTokens": 11858,
+          "outputTokens": 1528,
+          "cacheReadTokens": 45440,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 58826
+        }
+      }
+    },
+    "2026-11-13": {
+      "provider": {
+        "happ": {
+          "calls": 79,
+          "inputTokens": 288897,
+          "outputTokens": 209274,
+          "cacheReadTokens": 4381824,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 4879995
+        }
+      },
+      "project": {
+        "C:\\Users\\29322\\Documents\\deepseek-harness\\default-workspace": {
+          "calls": 79,
+          "inputTokens": 288897,
+          "outputTokens": 209274,
+          "cacheReadTokens": 4381824,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 4879995
+        }
+      },
+      "origin": {
+        "main": {
+          "calls": 79,
+          "inputTokens": 288897,
+          "outputTokens": 209274,
+          "cacheReadTokens": 4381824,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 4879995
+        }
+      },
+      "account": {
+        "unknown": {
+          "calls": 77,
+          "inputTokens": 274996,
+          "outputTokens": 48355,
+          "cacheReadTokens": 4254208,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 4577559
+        },
+        "fd8e6097-d022-4469-94ab-93f3797bce25": {
+          "calls": 2,
+          "inputTokens": 13901,
+          "outputTokens": 160919,
+          "cacheReadTokens": 127616,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 302436
+        }
+      }
+    },
+    "2026-10-13": {
+      "provider": {
+        "deepseek-official": {
+          "calls": 1,
+          "inputTokens": 917,
+          "outputTokens": 95,
+          "cacheReadTokens": 256,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 1268
+        }
+      },
+      "project": {
+        "C:\\Users\\29322\\Documents\\deepseek-harness\\default-workspace": {
+          "calls": 1,
+          "inputTokens": 917,
+          "outputTokens": 95,
+          "cacheReadTokens": 256,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 1268
+        }
+      },
+      "origin": {
+        "main": {
+          "calls": 1,
+          "inputTokens": 917,
+          "outputTokens": 95,
+          "cacheReadTokens": 256,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 1268
+        }
+      },
+      "account": {
+        "unknown": {
+          "calls": 1,
+          "inputTokens": 917,
+          "outputTokens": 95,
+          "cacheReadTokens": 256,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 1268
+        }
+      }
+    },
+    "2026-11-22": {
+      "provider": {
+        "happ": {
+          "calls": 39,
+          "inputTokens": 61399,
+          "outputTokens": 28770,
+          "cacheReadTokens": 1254912,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 1345081
+        },
+        "yang773": {
+          "calls": 346,
+          "inputTokens": 557261,
+          "outputTokens": 489269,
+          "cacheReadTokens": 48094976,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 49141506
+        },
+        "xc": {
+          "calls": 1,
+          "inputTokens": 0,
+          "outputTokens": 0,
+          "cacheReadTokens": 0,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 0
+        }
+      },
+      "project": {
+        "C:\\Users\\29322\\Documents\\deepseek-harness\\default-workspace": {
+          "calls": 39,
+          "inputTokens": 61399,
+          "outputTokens": 28770,
+          "cacheReadTokens": 1254912,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 1345081
+        },
+        "D:\\dsh": {
+          "calls": 342,
+          "inputTokens": 556668,
+          "outputTokens": 489244,
+          "cacheReadTokens": 48094976,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 49140888
+        }
+      },
+      "origin": {
+        "main": {
+          "calls": 352,
+          "inputTokens": 563805,
+          "outputTokens": 488779,
+          "cacheReadTokens": 47549312,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 48601896
+        },
+        "subagent": {
+          "calls": 34,
+          "inputTokens": 54855,
+          "outputTokens": 29260,
+          "cacheReadTokens": 1800576,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 1884691
+        }
+      },
+      "account": {
+        "unknown": {
+          "calls": 39,
+          "inputTokens": 61399,
+          "outputTokens": 28770,
+          "cacheReadTokens": 1254912,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 1345081
+        },
+        "fd8e6097-d022-4469-94ab-93f3797bce25": {
+          "calls": 347,
+          "inputTokens": 557261,
+          "outputTokens": 489269,
+          "cacheReadTokens": 48094976,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 49141506
+        }
+      }
+    },
+    "2026-11-23": {
+      "provider": {
+        "yang773": {
+          "calls": 272,
+          "inputTokens": 1302309,
+          "outputTokens": 379296,
+          "cacheReadTokens": 54296064,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 55977669
+        }
+      },
+      "project": {
+        "D:\\dsh": {
+          "calls": 269,
+          "inputTokens": 951025,
+          "outputTokens": 376659,
+          "cacheReadTokens": 54296064,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 55623748
+        }
+      },
+      "origin": {
+        "main": {
+          "calls": 272,
+          "inputTokens": 1302309,
+          "outputTokens": 379296,
+          "cacheReadTokens": 54296064,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 55977669
+        }
+      },
+      "account": {
+        "fd8e6097-d022-4469-94ab-93f3797bce25": {
+          "calls": 272,
+          "inputTokens": 1302309,
+          "outputTokens": 379296,
+          "cacheReadTokens": 54296064,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 55977669
+        }
+      }
+    },
+    "2026-11-24": {
+      "provider": {
+        "yang773": {
+          "calls": 65,
+          "inputTokens": 119434,
+          "outputTokens": 125888,
+          "cacheReadTokens": 2550144,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 2795466
+        }
+      },
+      "project": {
+        "D:\\dsh": {
+          "calls": 62,
+          "inputTokens": 118980,
+          "outputTokens": 125867,
+          "cacheReadTokens": 2550144,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 2794991
+        }
+      },
+      "origin": {
+        "main": {
+          "calls": 65,
+          "inputTokens": 119434,
+          "outputTokens": 125888,
+          "cacheReadTokens": 2550144,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 2795466
+        }
+      },
+      "account": {
+        "fd8e6097-d022-4469-94ab-93f3797bce25": {
+          "calls": 65,
+          "inputTokens": 119434,
+          "outputTokens": 125888,
+          "cacheReadTokens": 2550144,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 2795466
+        }
+      }
+    },
+    "2026-11-28": {
+      "provider": {
+        "xingchi-as": {
+          "calls": 1,
+          "inputTokens": 0,
+          "outputTokens": 0,
+          "cacheReadTokens": 0,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 0
+        },
+        "xc": {
+          "calls": 2,
+          "inputTokens": 8614,
+          "outputTokens": 183,
+          "cacheReadTokens": 18,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 8815
+        }
+      },
+      "project": {
+        "D:\\dsh": {
+          "calls": 1,
+          "inputTokens": 8488,
+          "outputTokens": 104,
+          "cacheReadTokens": 0,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 8592
+        }
+      },
+      "origin": {
+        "main": {
+          "calls": 3,
+          "inputTokens": 8614,
+          "outputTokens": 183,
+          "cacheReadTokens": 18,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 8815
+        }
+      },
+      "account": {
+        "fd8e6097-d022-4469-94ab-93f3797bce25": {
+          "calls": 3,
+          "inputTokens": 8614,
+          "outputTokens": 183,
+          "cacheReadTokens": 18,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 8815
+        }
+      }
+    },
+    "2026-12-01": {
+      "provider": {
+        "xc": {
+          "calls": 16,
+          "inputTokens": 13320990,
+          "outputTokens": 105930,
+          "cacheReadTokens": 268983,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 13695903
+        }
+      },
+      "project": {
+        "D:\\dsh": {
+          "calls": 15,
+          "inputTokens": 13302553,
+          "outputTokens": 105823,
+          "cacheReadTokens": 268983,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 13677359
+        }
+      },
+      "origin": {
+        "main": {
+          "calls": 16,
+          "inputTokens": 13320990,
+          "outputTokens": 105930,
+          "cacheReadTokens": 268983,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 13695903
+        }
+      },
+      "account": {
+        "fd8e6097-d022-4469-94ab-93f3797bce25": {
+          "calls": 16,
+          "inputTokens": 13320990,
+          "outputTokens": 105930,
+          "cacheReadTokens": 268983,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 13695903
+        }
+      }
+    },
+    "2026-12-02": {
+      "provider": {
+        "xc": {
+          "calls": 696,
+          "inputTokens": 9275601,
+          "outputTokens": 394615,
+          "cacheReadTokens": 78125214,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 87795430
+        },
+        "happ": {
+          "calls": 2,
+          "inputTokens": 115,
+          "outputTokens": 130,
+          "cacheReadTokens": 11392,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 11637
+        },
+        "yang-3": {
+          "calls": 135,
+          "inputTokens": 236399,
+          "outputTokens": 122792,
+          "cacheReadTokens": 16143104,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 16502295
+        }
+      },
+      "project": {
+        "D:\\dsh": {
+          "calls": 826,
+          "inputTokens": 9491865,
+          "outputTokens": 516569,
+          "cacheReadTokens": 94272345,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 104280779
+        }
+      },
+      "origin": {
+        "main": {
+          "calls": 428,
+          "inputTokens": 4843565,
+          "outputTokens": 287894,
+          "cacheReadTokens": 50014737,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 55146196
+        },
+        "subagent": {
+          "calls": 405,
+          "inputTokens": 4668550,
+          "outputTokens": 229643,
+          "cacheReadTokens": 44264973,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 49163166
+        }
+      },
+      "account": {
+        "fd8e6097-d022-4469-94ab-93f3797bce25": {
+          "calls": 833,
+          "inputTokens": 9512115,
+          "outputTokens": 517537,
+          "cacheReadTokens": 94279710,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 104309362
+        }
+      }
+    },
+    "2026-12-08": {
+      "provider": {
+        "xc": {
+          "calls": 19,
+          "inputTokens": 114896,
+          "outputTokens": 6864,
+          "cacheReadTokens": 302511,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 424271
+        },
+        "yang-3": {
+          "calls": 26,
+          "inputTokens": 278812,
+          "outputTokens": 26430,
+          "cacheReadTokens": 2731776,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 3037018
+        }
+      },
+      "project": {
+        "D:\\dsh": {
+          "calls": 39,
+          "inputTokens": 389355,
+          "outputTokens": 33099,
+          "cacheReadTokens": 3029830,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 3452284
+        }
+      },
+      "origin": {
+        "main": {
+          "calls": 45,
+          "inputTokens": 393708,
+          "outputTokens": 33294,
+          "cacheReadTokens": 3034287,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 3461289
+        }
+      },
+      "account": {
+        "fd8e6097-d022-4469-94ab-93f3797bce25": {
+          "calls": 45,
+          "inputTokens": 393708,
+          "outputTokens": 33294,
+          "cacheReadTokens": 3034287,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 3461289
+        }
+      }
+    },
+    "2026-12-10": {
+      "provider": {
+        "xc": {
+          "calls": 26,
+          "inputTokens": 600760,
+          "outputTokens": 13257,
+          "cacheReadTokens": 551648,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 1165665
+        },
+        "yang-3": {
+          "calls": 95,
+          "inputTokens": 1444256,
+          "outputTokens": 69533,
+          "cacheReadTokens": 8088384,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 9602173
+        },
+        "y": {
+          "calls": 342,
+          "inputTokens": 790220,
+          "outputTokens": 365411,
+          "cacheReadTokens": 56494464,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 57650095
+        }
+      },
+      "project": {
+        "D:\\dsh": {
+          "calls": 458,
+          "inputTokens": 2833250,
+          "outputTokens": 447852,
+          "cacheReadTokens": 65131623,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 68412725
+        }
+      },
+      "origin": {
+        "main": {
+          "calls": 363,
+          "inputTokens": 2504339,
+          "outputTokens": 325105,
+          "cacheReadTokens": 56183456,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 59012900
+        },
+        "subagent": {
+          "calls": 100,
+          "inputTokens": 330897,
+          "outputTokens": 123096,
+          "cacheReadTokens": 8951040,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 9405033
+        }
+      },
+      "account": {
+        "fd8e6097-d022-4469-94ab-93f3797bce25": {
+          "calls": 463,
+          "inputTokens": 2835236,
+          "outputTokens": 448201,
+          "cacheReadTokens": 65134496,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 68417933
+        }
+      }
+    }
+  },
+  "byDayModel": {
+    "2026-11-16": {
+      "happ/ultrarouter/gpt-6.1-sol": {
+        "calls": 11,
+        "inputTokens": 55953,
+        "outputTokens": 3262,
+        "cacheReadTokens": 45952,
+        "cacheWriteTokens": 0,
+        "reasoningTokens": 0,
+        "totalTokens": 105167,
+        "cacheHitRate": 0.45092978754722535
+      },
+      "happ/happycoding/deepseek-v4.1-flash": {
+        "calls": 190,
+        "inputTokens": 225015,
+        "outputTokens": 168287,
+        "cacheReadTokens": 25897472,
+        "cacheWriteTokens": 0,
+        "reasoningTokens": 0,
+        "totalTokens": 26290774,
+        "cacheHitRate": 0.9913861570684293
+      },
+      "happ/ultrarouter/deepseek-v4.1-flash": {
+        "calls": 2,
+        "inputTokens": 20662,
+        "outputTokens": 312,
+        "cacheReadTokens": 0,
+        "cacheWriteTokens": 0,
+        "reasoningTokens": 0,
+        "totalTokens": 20974,
+        "cacheHitRate": 0
+      }
+    },
+    "2026-11-21": {
+      "xc/gpt-6.1-sol": {
+        "calls": 137,
+        "inputTokens": 896958,
+        "outputTokens": 85848,
+        "cacheReadTokens": 8585669,
+        "cacheWriteTokens": 0,
+        "reasoningTokens": 0,
+        "totalTokens": 9568475,
+        "cacheHitRate": 0.90541038891438
+      },
+      "happ/happycoding/deepseek-v4.1-flash": {
+        "calls": 1,
+        "inputTokens": 97,
+        "outputTokens": 116,
+        "cacheReadTokens": 10240,
+        "cacheWriteTokens": 0,
+        "reasoningTokens": 0,
+        "totalTokens": 10453,
+        "cacheHitRate": 0.9906162329495986
+      },
+      "happ/xingchiapi/gpt-6.1-sol": {
+        "calls": 7,
+        "inputTokens": 6775,
+        "outputTokens": 1107,
+        "cacheReadTokens": 51762,
+        "cacheWriteTokens": 0,
+        "reasoningTokens": 0,
+        "totalTokens": 59644,
+        "cacheHitRate": 0.8842612364829082
+      }
+    },
+    "2026-11-19": {
+      "happ/happycoding/deepseek-v4.1-flash": {
+        "calls": 4,
+        "inputTokens": 1367,
+        "outputTokens": 1433,
+        "cacheReadTokens": 42880,
+        "cacheWriteTokens": 0,
+        "reasoningTokens": 0,
+        "totalTokens": 45680,
+        "cacheHitRate": 0.9691052500734513
+      },
+      "happ/ultrarouter/deepseek-v4.1-flash": {
+        "calls": 18,
+        "inputTokens": 42295,
+        "outputTokens": 8157,
+        "cacheReadTokens": 289408,
+        "cacheWriteTokens": 0,
+        "reasoningTokens": 0,
+        "totalTokens": 339860,
+        "cacheHitRate": 0.8724913552183731
+      }
+    },
+    "2026-11-15": {
+      "happ/happycoding/deepseek-v4.1-flash": {
+        "calls": 28,
+        "inputTokens": 121924,
+        "outputTokens": 32931,
+        "cacheReadTokens": 2160256,
+        "cacheWriteTokens": 0,
+        "reasoningTokens": 0,
+        "totalTokens": 2315111,
+        "cacheHitRate": 0.9465756425873507
+      }
+    },
+    "2026-11-20": {
+      "happ/xingchiapi/gpt-6.1-sol": {
+        "calls": 11,
+        "inputTokens": 46192,
+        "outputTokens": 3835,
+        "cacheReadTokens": 103177,
+        "cacheWriteTokens": 0,
+        "reasoningTokens": 0,
+        "totalTokens": 153204,
+        "cacheHitRate": 0.6907524318968461
+      },
+      "xc/gpt-6.1-sol": {
+        "calls": 22,
+        "inputTokens": 308303,
+        "outputTokens": 31486,
+        "cacheReadTokens": 655333,
+        "cacheWriteTokens": 0,
+        "reasoningTokens": 0,
+        "totalTokens": 995122,
+        "cacheHitRate": 0.6800628037972845
+      },
+      "happ/happycoding/deepseek-v4.1-flash": {
+        "calls": 1,
+        "inputTokens": 97,
+        "outputTokens": 29,
+        "cacheReadTokens": 10240,
+        "cacheWriteTokens": 0,
+        "reasoningTokens": 0,
+        "totalTokens": 10366,
+        "cacheHitRate": 0.9906162329495986
+      }
+    },
+    "2026-11-17": {
+      "happ/happycoding/deepseek-v4.1-flash": {
+        "calls": 5,
+        "inputTokens": 11858,
+        "outputTokens": 1528,
+        "cacheReadTokens": 45440,
+        "cacheWriteTokens": 0,
+        "reasoningTokens": 0,
+        "totalTokens": 58826,
+        "cacheHitRate": 0.7930468777269712
+      }
+    },
+    "2026-11-13": {
+      "happ/happycoding/deepseek-v4.1-flash": {
+        "calls": 79,
+        "inputTokens": 288897,
+        "outputTokens": 209274,
+        "cacheReadTokens": 4381824,
+        "cacheWriteTokens": 0,
+        "reasoningTokens": 0,
+        "totalTokens": 4879995,
+        "cacheHitRate": 0.9381472367970598
+      }
+    },
+    "2026-10-13": {
+      "deepseek-official/deepseek-v4.1-flash": {
+        "calls": 1,
+        "inputTokens": 917,
+        "outputTokens": 95,
+        "cacheReadTokens": 256,
+        "cacheWriteTokens": 0,
+        "reasoningTokens": 0,
+        "totalTokens": 1268,
+        "cacheHitRate": 0.21824381926683717
+      }
+    },
+    "2026-11-22": {
+      "happ/happycoding/deepseek-v4.1-flash": {
+        "calls": 39,
+        "inputTokens": 61399,
+        "outputTokens": 28770,
+        "cacheReadTokens": 1254912,
+        "cacheWriteTokens": 0,
+        "reasoningTokens": 0,
+        "totalTokens": 1345081,
+        "cacheHitRate": 0.9533552481138576
+      },
+      "yang773/deepseek-v4.1-flash": {
+        "calls": 346,
+        "inputTokens": 557261,
+        "outputTokens": 489269,
+        "cacheReadTokens": 48094976,
+        "cacheWriteTokens": 0,
+        "reasoningTokens": 0,
+        "totalTokens": 49141506,
+        "cacheHitRate": 0.9885460354063473
+      },
+      "xc/gpt-6.1-sol": {
+        "calls": 1,
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cacheReadTokens": 0,
+        "cacheWriteTokens": 0,
+        "reasoningTokens": 0,
+        "totalTokens": 0,
+        "cacheHitRate": 0
+      }
+    },
+    "2026-11-23": {
+      "yang773/deepseek-v4.1-flash": {
+        "calls": 272,
+        "inputTokens": 1302309,
+        "outputTokens": 379296,
+        "cacheReadTokens": 54296064,
+        "cacheWriteTokens": 0,
+        "reasoningTokens": 0,
+        "totalTokens": 55977669,
+        "cacheHitRate": 0.9765764908264492
+      }
+    },
+    "2026-11-24": {
+      "yang773/deepseek-v4.1-flash": {
+        "calls": 65,
+        "inputTokens": 119434,
+        "outputTokens": 125888,
+        "cacheReadTokens": 2550144,
+        "cacheWriteTokens": 0,
+        "reasoningTokens": 0,
+        "totalTokens": 2795466,
+        "cacheHitRate": 0.955261093700952
+      }
+    },
+    "2026-11-28": {
+      "xingchi-as/gpt-6-astra": {
+        "calls": 1,
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cacheReadTokens": 0,
+        "cacheWriteTokens": 0,
+        "reasoningTokens": 0,
+        "totalTokens": 0,
+        "cacheHitRate": 0
+      },
+      "xc/gpt-6.1-sol": {
+        "calls": 2,
+        "inputTokens": 8614,
+        "outputTokens": 183,
+        "cacheReadTokens": 18,
+        "cacheWriteTokens": 0,
+        "reasoningTokens": 0,
+        "totalTokens": 8815,
+        "cacheHitRate": 0.0020852641334569047
+      }
+    },
+    "2026-12-01": {
+      "xc/gpt-6.1-sol": {
+        "calls": 16,
+        "inputTokens": 13320990,
+        "outputTokens": 105930,
+        "cacheReadTokens": 268983,
+        "cacheWriteTokens": 0,
+        "reasoningTokens": 0,
+        "totalTokens": 13695903,
+        "cacheHitRate": 0.0197927545551415
+      }
+    },
+    "2026-12-02": {
+      "xc/gpt-6.1-sol": {
+        "calls": 696,
+        "inputTokens": 9275601,
+        "outputTokens": 394615,
+        "cacheReadTokens": 78125214,
+        "cacheWriteTokens": 0,
+        "reasoningTokens": 0,
+        "totalTokens": 87795430,
+        "cacheHitRate": 0.8938728317350358
+      },
+      "happ/happycoding/deepseek-v4.1-flash": {
+        "calls": 2,
+        "inputTokens": 115,
+        "outputTokens": 130,
+        "cacheReadTokens": 11392,
+        "cacheWriteTokens": 0,
+        "reasoningTokens": 0,
+        "totalTokens": 11637,
+        "cacheHitRate": 0.9900060832536717
+      },
+      "yang-3/deepseek-v4.1-flash": {
+        "calls": 135,
+        "inputTokens": 236399,
+        "outputTokens": 122792,
+        "cacheReadTokens": 16143104,
+        "cacheWriteTokens": 0,
+        "reasoningTokens": 0,
+        "totalTokens": 16502295,
+        "cacheHitRate": 0.9855673887052617
+      }
+    },
+    "2026-12-08": {
+      "xc/gpt-6.1-sol": {
+        "calls": 19,
+        "inputTokens": 114896,
+        "outputTokens": 6864,
+        "cacheReadTokens": 302511,
+        "cacheWriteTokens": 0,
+        "reasoningTokens": 0,
+        "totalTokens": 424271,
+        "cacheHitRate": 0.7247386843057256
+      },
+      "yang-3/deepseek-v4.1-flash": {
+        "calls": 26,
+        "inputTokens": 278812,
+        "outputTokens": 26430,
+        "cacheReadTokens": 2731776,
+        "cacheWriteTokens": 0,
+        "reasoningTokens": 0,
+        "totalTokens": 3037018,
+        "cacheHitRate": 0.9073895199210253
+      }
+    },
+    "2026-12-10": {
+      "xc/gpt-6.1-sol": {
+        "calls": 26,
+        "inputTokens": 600760,
+        "outputTokens": 13257,
+        "cacheReadTokens": 551648,
+        "cacheWriteTokens": 0,
+        "reasoningTokens": 0,
+        "totalTokens": 1165665,
+        "cacheHitRate": 0.47869157451180483
+      },
+      "yang-3/deepseek-v4.1-flash": {
+        "calls": 95,
+        "inputTokens": 1444256,
+        "outputTokens": 69533,
+        "cacheReadTokens": 8088384,
+        "cacheWriteTokens": 0,
+        "reasoningTokens": 0,
+        "totalTokens": 9602173,
+        "cacheHitRate": 0.8484935967371053
+      },
+      "y/deepseek-v4.1-flash": {
+        "calls": 342,
+        "inputTokens": 790220,
+        "outputTokens": 365411,
+        "cacheReadTokens": 56494464,
+        "cacheWriteTokens": 0,
+        "reasoningTokens": 0,
+        "totalTokens": 57650095,
+        "cacheHitRate": 0.9862053878136082
+      }
+    }
+  },
+  "byDayModelName": {
+    "2026-11-16": {
+      "ultrarouter/gpt-6.1-sol": {
+        "calls": 11,
+        "inputTokens": 55953,
+        "outputTokens": 3262,
+        "cacheReadTokens": 45952,
+        "cacheWriteTokens": 0,
+        "reasoningTokens": 0,
+        "totalTokens": 105167,
+        "cacheHitRate": 0.45092978754722535
+      },
+      "happycoding/deepseek-v4.1-flash": {
+        "calls": 190,
+        "inputTokens": 225015,
+        "outputTokens": 168287,
+        "cacheReadTokens": 25897472,
+        "cacheWriteTokens": 0,
+        "reasoningTokens": 0,
+        "totalTokens": 26290774,
+        "cacheHitRate": 0.9913861570684293
+      },
+      "ultrarouter/deepseek-v4.1-flash": {
+        "calls": 2,
+        "inputTokens": 20662,
+        "outputTokens": 312,
+        "cacheReadTokens": 0,
+        "cacheWriteTokens": 0,
+        "reasoningTokens": 0,
+        "totalTokens": 20974,
+        "cacheHitRate": 0
+      }
+    },
+    "2026-11-21": {
+      "gpt-6.1-sol": {
+        "calls": 137,
+        "inputTokens": 896958,
+        "outputTokens": 85848,
+        "cacheReadTokens": 8585669,
+        "cacheWriteTokens": 0,
+        "reasoningTokens": 0,
+        "totalTokens": 9568475,
+        "cacheHitRate": 0.90541038891438
+      },
+      "happycoding/deepseek-v4.1-flash": {
+        "calls": 1,
+        "inputTokens": 97,
+        "outputTokens": 116,
+        "cacheReadTokens": 10240,
+        "cacheWriteTokens": 0,
+        "reasoningTokens": 0,
+        "totalTokens": 10453,
+        "cacheHitRate": 0.9906162329495986
+      },
+      "xingchiapi/gpt-6.1-sol": {
+        "calls": 7,
+        "inputTokens": 6775,
+        "outputTokens": 1107,
+        "cacheReadTokens": 51762,
+        "cacheWriteTokens": 0,
+        "reasoningTokens": 0,
+        "totalTokens": 59644,
+        "cacheHitRate": 0.8842612364829082
+      }
+    },
+    "2026-11-19": {
+      "happycoding/deepseek-v4.1-flash": {
+        "calls": 4,
+        "inputTokens": 1367,
+        "outputTokens": 1433,
+        "cacheReadTokens": 42880,
+        "cacheWriteTokens": 0,
+        "reasoningTokens": 0,
+        "totalTokens": 45680,
+        "cacheHitRate": 0.9691052500734513
+      },
+      "ultrarouter/deepseek-v4.1-flash": {
+        "calls": 18,
+        "inputTokens": 42295,
+        "outputTokens": 8157,
+        "cacheReadTokens": 289408,
+        "cacheWriteTokens": 0,
+        "reasoningTokens": 0,
+        "totalTokens": 339860,
+        "cacheHitRate": 0.8724913552183731
+      }
+    },
+    "2026-11-15": {
+      "happycoding/deepseek-v4.1-flash": {
+        "calls": 28,
+        "inputTokens": 121924,
+        "outputTokens": 32931,
+        "cacheReadTokens": 2160256,
+        "cacheWriteTokens": 0,
+        "reasoningTokens": 0,
+        "totalTokens": 2315111,
+        "cacheHitRate": 0.9465756425873507
+      }
+    },
+    "2026-11-20": {
+      "xingchiapi/gpt-6.1-sol": {
+        "calls": 11,
+        "inputTokens": 46192,
+        "outputTokens": 3835,
+        "cacheReadTokens": 103177,
+        "cacheWriteTokens": 0,
+        "reasoningTokens": 0,
+        "totalTokens": 153204,
+        "cacheHitRate": 0.6907524318968461
+      },
+      "gpt-6.1-sol": {
+        "calls": 22,
+        "inputTokens": 308303,
+        "outputTokens": 31486,
+        "cacheReadTokens": 655333,
+        "cacheWriteTokens": 0,
+        "reasoningTokens": 0,
+        "totalTokens": 995122,
+        "cacheHitRate": 0.6800628037972845
+      },
+      "happycoding/deepseek-v4.1-flash": {
+        "calls": 1,
+        "inputTokens": 97,
+        "outputTokens": 29,
+        "cacheReadTokens": 10240,
+        "cacheWriteTokens": 0,
+        "reasoningTokens": 0,
+        "totalTokens": 10366,
+        "cacheHitRate": 0.9906162329495986
+      }
+    },
+    "2026-11-17": {
+      "happycoding/deepseek-v4.1-flash": {
+        "calls": 5,
+        "inputTokens": 11858,
+        "outputTokens": 1528,
+        "cacheReadTokens": 45440,
+        "cacheWriteTokens": 0,
+        "reasoningTokens": 0,
+        "totalTokens": 58826,
+        "cacheHitRate": 0.7930468777269712
+      }
+    },
+    "2026-11-13": {
+      "happycoding/deepseek-v4.1-flash": {
+        "calls": 79,
+        "inputTokens": 288897,
+        "outputTokens": 209274,
+        "cacheReadTokens": 4381824,
+        "cacheWriteTokens": 0,
+        "reasoningTokens": 0,
+        "totalTokens": 4879995,
+        "cacheHitRate": 0.9381472367970598
+      }
+    },
+    "2026-10-13": {
+      "deepseek-v4.1-flash": {
+        "calls": 1,
+        "inputTokens": 917,
+        "outputTokens": 95,
+        "cacheReadTokens": 256,
+        "cacheWriteTokens": 0,
+        "reasoningTokens": 0,
+        "totalTokens": 1268,
+        "cacheHitRate": 0.21824381926683717
+      }
+    },
+    "2026-11-22": {
+      "happycoding/deepseek-v4.1-flash": {
+        "calls": 39,
+        "inputTokens": 61399,
+        "outputTokens": 28770,
+        "cacheReadTokens": 1254912,
+        "cacheWriteTokens": 0,
+        "reasoningTokens": 0,
+        "totalTokens": 1345081,
+        "cacheHitRate": 0.9533552481138576
+      },
+      "deepseek-v4.1-flash": {
+        "calls": 346,
+        "inputTokens": 557261,
+        "outputTokens": 489269,
+        "cacheReadTokens": 48094976,
+        "cacheWriteTokens": 0,
+        "reasoningTokens": 0,
+        "totalTokens": 49141506,
+        "cacheHitRate": 0.9885460354063473
+      },
+      "gpt-6.1-sol": {
+        "calls": 1,
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cacheReadTokens": 0,
+        "cacheWriteTokens": 0,
+        "reasoningTokens": 0,
+        "totalTokens": 0,
+        "cacheHitRate": 0
+      }
+    },
+    "2026-11-23": {
+      "deepseek-v4.1-flash": {
+        "calls": 272,
+        "inputTokens": 1302309,
+        "outputTokens": 379296,
+        "cacheReadTokens": 54296064,
+        "cacheWriteTokens": 0,
+        "reasoningTokens": 0,
+        "totalTokens": 55977669,
+        "cacheHitRate": 0.9765764908264492
+      }
+    },
+    "2026-11-24": {
+      "deepseek-v4.1-flash": {
+        "calls": 65,
+        "inputTokens": 119434,
+        "outputTokens": 125888,
+        "cacheReadTokens": 2550144,
+        "cacheWriteTokens": 0,
+        "reasoningTokens": 0,
+        "totalTokens": 2795466,
+        "cacheHitRate": 0.955261093700952
+      }
+    },
+    "2026-11-28": {
+      "gpt-6-astra": {
+        "calls": 1,
+        "inputTokens": 0,
+        "outputTokens": 0,
+        "cacheReadTokens": 0,
+        "cacheWriteTokens": 0,
+        "reasoningTokens": 0,
+        "totalTokens": 0,
+        "cacheHitRate": 0
+      },
+      "gpt-6.1-sol": {
+        "calls": 2,
+        "inputTokens": 8614,
+        "outputTokens": 183,
+        "cacheReadTokens": 18,
+        "cacheWriteTokens": 0,
+        "reasoningTokens": 0,
+        "totalTokens": 8815,
+        "cacheHitRate": 0.0020852641334569047
+      }
+    },
+    "2026-12-01": {
+      "gpt-6.1-sol": {
+        "calls": 16,
+        "inputTokens": 13320990,
+        "outputTokens": 105930,
+        "cacheReadTokens": 268983,
+        "cacheWriteTokens": 0,
+        "reasoningTokens": 0,
+        "totalTokens": 13695903,
+        "cacheHitRate": 0.0197927545551415
+      }
+    },
+    "2026-12-02": {
+      "gpt-6.1-sol": {
+        "calls": 696,
+        "inputTokens": 9275601,
+        "outputTokens": 394615,
+        "cacheReadTokens": 78125214,
+        "cacheWriteTokens": 0,
+        "reasoningTokens": 0,
+        "totalTokens": 87795430,
+        "cacheHitRate": 0.8938728317350358
+      },
+      "happycoding/deepseek-v4.1-flash": {
+        "calls": 2,
+        "inputTokens": 115,
+        "outputTokens": 130,
+        "cacheReadTokens": 11392,
+        "cacheWriteTokens": 0,
+        "reasoningTokens": 0,
+        "totalTokens": 11637,
+        "cacheHitRate": 0.9900060832536717
+      },
+      "deepseek-v4.1-flash": {
+        "calls": 135,
+        "inputTokens": 236399,
+        "outputTokens": 122792,
+        "cacheReadTokens": 16143104,
+        "cacheWriteTokens": 0,
+        "reasoningTokens": 0,
+        "totalTokens": 16502295,
+        "cacheHitRate": 0.9855673887052617
+      }
+    },
+    "2026-12-08": {
+      "gpt-6.1-sol": {
+        "calls": 19,
+        "inputTokens": 114896,
+        "outputTokens": 6864,
+        "cacheReadTokens": 302511,
+        "cacheWriteTokens": 0,
+        "reasoningTokens": 0,
+        "totalTokens": 424271,
+        "cacheHitRate": 0.7247386843057256
+      },
+      "deepseek-v4.1-flash": {
+        "calls": 26,
+        "inputTokens": 278812,
+        "outputTokens": 26430,
+        "cacheReadTokens": 2731776,
+        "cacheWriteTokens": 0,
+        "reasoningTokens": 0,
+        "totalTokens": 3037018,
+        "cacheHitRate": 0.9073895199210253
+      }
+    },
+    "2026-12-10": {
+      "gpt-6.1-sol": {
+        "calls": 26,
+        "inputTokens": 600760,
+        "outputTokens": 13257,
+        "cacheReadTokens": 551648,
+        "cacheWriteTokens": 0,
+        "reasoningTokens": 0,
+        "totalTokens": 1165665,
+        "cacheHitRate": 0.47869157451180483
+      },
+      "deepseek-v4.1-flash": {
+        "calls": 437,
+        "inputTokens": 2234476,
+        "outputTokens": 434944,
+        "cacheReadTokens": 64582848,
+        "cacheWriteTokens": 0,
+        "reasoningTokens": 0,
+        "totalTokens": 67252268,
+        "cacheHitRate": 0.9665584332590152
+      }
+    }
+  },
+  "byModelFacets": {
+    "ultrarouter/gpt-6.1-sol": {
+      "provider": {
+        "happ": {
+          "calls": 11,
+          "inputTokens": 55953,
+          "outputTokens": 3262,
+          "cacheReadTokens": 45952,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 105167,
+          "cacheHitRate": 0.45092978754722535
+        }
+      },
+      "project": {
+        "C:\\Users\\29322\\Documents\\deepseek-harness\\default-workspace": {
+          "calls": 11,
+          "inputTokens": 55953,
+          "outputTokens": 3262,
+          "cacheReadTokens": 45952,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 105167,
+          "cacheHitRate": 0.45092978754722535
+        }
+      },
+      "origin": {
+        "subagent": {
+          "calls": 5,
+          "inputTokens": 42991,
+          "outputTokens": 620,
+          "cacheReadTokens": 0,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 43611,
+          "cacheHitRate": 0
+        },
+        "main": {
+          "calls": 6,
+          "inputTokens": 12962,
+          "outputTokens": 2642,
+          "cacheReadTokens": 45952,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 61556,
+          "cacheHitRate": 0.7799843840173812
+        }
+      },
+      "account": {
+        "unknown": {
+          "calls": 5,
+          "inputTokens": 42991,
+          "outputTokens": 620,
+          "cacheReadTokens": 0,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 43611,
+          "cacheHitRate": 0
+        },
+        "fd8e6097-d022-4469-94ab-93f3797bce25": {
+          "calls": 6,
+          "inputTokens": 12962,
+          "outputTokens": 2642,
+          "cacheReadTokens": 45952,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 61556,
+          "cacheHitRate": 0.7799843840173812
+        }
+      },
+      "day": {
+        "2026-11-16": {
+          "calls": 11,
+          "inputTokens": 55953,
+          "outputTokens": 3262,
+          "cacheReadTokens": 45952,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 105167,
+          "cacheHitRate": 0.45092978754722535
+        }
+      }
+    },
+    "gpt-6.1-sol": {
+      "provider": {
+        "xc": {
+          "calls": 919,
+          "inputTokens": 24526122,
+          "outputTokens": 638183,
+          "cacheReadTokens": 88489376,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 113653681,
+          "cacheHitRate": 0.7829844363469513
+        }
+      },
+      "project": {
+        "C:\\Users\\29322\\Documents\\deepseek-harness\\default-workspace": {
+          "calls": 159,
+          "inputTokens": 1205261,
+          "outputTokens": 117334,
+          "cacheReadTokens": 9241002,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 10563597,
+          "cacheHitRate": 0.8846227593542303
+        },
+        "D:\\dsh": {
+          "calls": 749,
+          "inputTokens": 23276340,
+          "outputTokens": 519411,
+          "cacheReadTokens": 79233789,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 103029540,
+          "cacheHitRate": 0.7729361944320644
+        }
+      },
+      "origin": {
+        "subagent": {
+          "calls": 515,
+          "inputTokens": 5283966,
+          "outputTokens": 294685,
+          "cacheReadTokens": 50221994,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 55800645,
+          "cacheHitRate": 0.9048036282950516
+        },
+        "main": {
+          "calls": 404,
+          "inputTokens": 19242156,
+          "outputTokens": 343498,
+          "cacheReadTokens": 38267382,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 57853036,
+          "cacheHitRate": 0.6654093100174097
+        }
+      },
+      "account": {
+        "unknown": {
+          "calls": 132,
+          "inputTokens": 923719,
+          "outputTokens": 96528,
+          "cacheReadTokens": 6612354,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 7632601,
+          "cacheHitRate": 0.8774270100621372
+        },
+        "fd8e6097-d022-4469-94ab-93f3797bce25": {
+          "calls": 787,
+          "inputTokens": 23602403,
+          "outputTokens": 541655,
+          "cacheReadTokens": 81877022,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 106021080,
+          "cacheHitRate": 0.7762369011776468
+        }
+      },
+      "day": {
+        "2026-11-21": {
+          "calls": 137,
+          "inputTokens": 896958,
+          "outputTokens": 85848,
+          "cacheReadTokens": 8585669,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 9568475,
+          "cacheHitRate": 0.90541038891438
+        },
+        "2026-11-20": {
+          "calls": 22,
+          "inputTokens": 308303,
+          "outputTokens": 31486,
+          "cacheReadTokens": 655333,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 995122,
+          "cacheHitRate": 0.6800628037972845
+        },
+        "2026-11-22": {
+          "calls": 1,
+          "inputTokens": 0,
+          "outputTokens": 0,
+          "cacheReadTokens": 0,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 0,
+          "cacheHitRate": 0
+        },
+        "2026-11-28": {
+          "calls": 2,
+          "inputTokens": 8614,
+          "outputTokens": 183,
+          "cacheReadTokens": 18,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 8815,
+          "cacheHitRate": 0.0020852641334569047
+        },
+        "2026-12-01": {
+          "calls": 16,
+          "inputTokens": 13320990,
+          "outputTokens": 105930,
+          "cacheReadTokens": 268983,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 13695903,
+          "cacheHitRate": 0.0197927545551415
+        },
+        "2026-12-02": {
+          "calls": 696,
+          "inputTokens": 9275601,
+          "outputTokens": 394615,
+          "cacheReadTokens": 78125214,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 87795430,
+          "cacheHitRate": 0.8938728317350358
+        },
+        "2026-12-08": {
+          "calls": 19,
+          "inputTokens": 114896,
+          "outputTokens": 6864,
+          "cacheReadTokens": 302511,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 424271,
+          "cacheHitRate": 0.7247386843057256
+        },
+        "2026-12-10": {
+          "calls": 26,
+          "inputTokens": 600760,
+          "outputTokens": 13257,
+          "cacheReadTokens": 551648,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 1165665,
+          "cacheHitRate": 0.47869157451180483
+        }
+      }
+    },
+    "happycoding/deepseek-v4.1-flash": {
+      "provider": {
+        "happ": {
+          "calls": 349,
+          "inputTokens": 710769,
+          "outputTokens": 442498,
+          "cacheReadTokens": 33814656,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 34967923,
+          "cacheHitRate": 0.9794131715974532
+        }
+      },
+      "project": {
+        "C:\\Users\\29322\\Documents\\deepseek-harness\\default-workspace": {
+          "calls": 347,
+          "inputTokens": 710654,
+          "outputTokens": 442368,
+          "cacheReadTokens": 33803264,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 34956286,
+          "cacheHitRate": 0.9794096399023722
+        },
+        "D:\\dsh": {
+          "calls": 1,
+          "inputTokens": 115,
+          "outputTokens": 130,
+          "cacheReadTokens": 11392,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 11637,
+          "cacheHitRate": 0.9900060832536717
+        }
+      },
+      "origin": {
+        "main": {
+          "calls": 349,
+          "inputTokens": 710769,
+          "outputTokens": 442498,
+          "cacheReadTokens": 33814656,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 34967923,
+          "cacheHitRate": 0.9794131715974532
+        }
+      },
+      "account": {
+        "unknown": {
+          "calls": 344,
+          "inputTokens": 696656,
+          "outputTokens": 281420,
+          "cacheReadTokens": 33665408,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 34643484,
+          "cacheHitRate": 0.979726014130001
+        },
+        "fd8e6097-d022-4469-94ab-93f3797bce25": {
+          "calls": 5,
+          "inputTokens": 14113,
+          "outputTokens": 161078,
+          "cacheReadTokens": 149248,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 324439,
+          "cacheHitRate": 0.9136085112113662
+        }
+      },
+      "day": {
+        "2026-11-19": {
+          "calls": 4,
+          "inputTokens": 1367,
+          "outputTokens": 1433,
+          "cacheReadTokens": 42880,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 45680,
+          "cacheHitRate": 0.9691052500734513
+        },
+        "2026-11-15": {
+          "calls": 28,
+          "inputTokens": 121924,
+          "outputTokens": 32931,
+          "cacheReadTokens": 2160256,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 2315111,
+          "cacheHitRate": 0.9465756425873507
+        },
+        "2026-11-17": {
+          "calls": 5,
+          "inputTokens": 11858,
+          "outputTokens": 1528,
+          "cacheReadTokens": 45440,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 58826,
+          "cacheHitRate": 0.7930468777269712
+        },
+        "2026-11-16": {
+          "calls": 190,
+          "inputTokens": 225015,
+          "outputTokens": 168287,
+          "cacheReadTokens": 25897472,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 26290774,
+          "cacheHitRate": 0.9913861570684293
+        },
+        "2026-11-13": {
+          "calls": 79,
+          "inputTokens": 288897,
+          "outputTokens": 209274,
+          "cacheReadTokens": 4381824,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 4879995,
+          "cacheHitRate": 0.9381472367970598
+        },
+        "2026-11-21": {
+          "calls": 1,
+          "inputTokens": 97,
+          "outputTokens": 116,
+          "cacheReadTokens": 10240,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 10453,
+          "cacheHitRate": 0.9906162329495986
+        },
+        "2026-11-22": {
+          "calls": 39,
+          "inputTokens": 61399,
+          "outputTokens": 28770,
+          "cacheReadTokens": 1254912,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 1345081,
+          "cacheHitRate": 0.9533552481138576
+        },
+        "2026-11-20": {
+          "calls": 1,
+          "inputTokens": 97,
+          "outputTokens": 29,
+          "cacheReadTokens": 10240,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 10366,
+          "cacheHitRate": 0.9906162329495986
+        },
+        "2026-12-02": {
+          "calls": 2,
+          "inputTokens": 115,
+          "outputTokens": 130,
+          "cacheReadTokens": 11392,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 11637,
+          "cacheHitRate": 0.9900060832536717
+        }
+      }
+    },
+    "xingchiapi/gpt-6.1-sol": {
+      "provider": {
+        "happ": {
+          "calls": 18,
+          "inputTokens": 52967,
+          "outputTokens": 4942,
+          "cacheReadTokens": 154939,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 212848,
+          "cacheHitRate": 0.7452358277298394
+        }
+      },
+      "project": {
+        "C:\\Users\\29322\\Documents\\deepseek-harness\\default-workspace": {
+          "calls": 18,
+          "inputTokens": 52967,
+          "outputTokens": 4942,
+          "cacheReadTokens": 154939,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 212848,
+          "cacheHitRate": 0.7452358277298394
+        }
+      },
+      "origin": {
+        "main": {
+          "calls": 18,
+          "inputTokens": 52967,
+          "outputTokens": 4942,
+          "cacheReadTokens": 154939,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 212848,
+          "cacheHitRate": 0.7452358277298394
+        }
+      },
+      "account": {
+        "unknown": {
+          "calls": 16,
+          "inputTokens": 47555,
+          "outputTokens": 4284,
+          "cacheReadTokens": 121259,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 173098,
+          "cacheHitRate": 0.7182994301420498
+        },
+        "fd8e6097-d022-4469-94ab-93f3797bce25": {
+          "calls": 2,
+          "inputTokens": 5412,
+          "outputTokens": 658,
+          "cacheReadTokens": 33680,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 39750,
+          "cacheHitRate": 0.8615573518878543
+        }
+      },
+      "day": {
+        "2026-11-20": {
+          "calls": 11,
+          "inputTokens": 46192,
+          "outputTokens": 3835,
+          "cacheReadTokens": 103177,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 153204,
+          "cacheHitRate": 0.6907524318968461
+        },
+        "2026-11-21": {
+          "calls": 7,
+          "inputTokens": 6775,
+          "outputTokens": 1107,
+          "cacheReadTokens": 51762,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 59644,
+          "cacheHitRate": 0.8842612364829082
+        }
+      }
+    },
+    "ultrarouter/deepseek-v4.1-flash": {
+      "provider": {
+        "happ": {
+          "calls": 20,
+          "inputTokens": 62957,
+          "outputTokens": 8469,
+          "cacheReadTokens": 289408,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 360834,
+          "cacheHitRate": 0.8213301548110624
+        }
+      },
+      "project": {
+        "C:\\Users\\29322\\Documents\\deepseek-harness\\default-workspace": {
+          "calls": 20,
+          "inputTokens": 62957,
+          "outputTokens": 8469,
+          "cacheReadTokens": 289408,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 360834,
+          "cacheHitRate": 0.8213301548110624
+        }
+      },
+      "origin": {
+        "main": {
+          "calls": 20,
+          "inputTokens": 62957,
+          "outputTokens": 8469,
+          "cacheReadTokens": 289408,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 360834,
+          "cacheHitRate": 0.8213301548110624
+        }
+      },
+      "account": {
+        "unknown": {
+          "calls": 20,
+          "inputTokens": 62957,
+          "outputTokens": 8469,
+          "cacheReadTokens": 289408,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 360834,
+          "cacheHitRate": 0.8213301548110624
+        }
+      },
+      "day": {
+        "2026-11-16": {
+          "calls": 2,
+          "inputTokens": 20662,
+          "outputTokens": 312,
+          "cacheReadTokens": 0,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 20974,
+          "cacheHitRate": 0
+        },
+        "2026-11-19": {
+          "calls": 18,
+          "inputTokens": 42295,
+          "outputTokens": 8157,
+          "cacheReadTokens": 289408,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 339860,
+          "cacheHitRate": 0.8724913552183731
+        }
+      }
+    },
+    "deepseek-v4.1-flash": {
+      "provider": {
+        "deepseek-official": {
+          "calls": 1,
+          "inputTokens": 917,
+          "outputTokens": 95,
+          "cacheReadTokens": 256,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 1268,
+          "cacheHitRate": 0.21824381926683717
+        },
+        "yang773": {
+          "calls": 683,
+          "inputTokens": 1979004,
+          "outputTokens": 994453,
+          "cacheReadTokens": 104941184,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 107914641,
+          "cacheHitRate": 0.981490829402582
+        },
+        "yang-3": {
+          "calls": 256,
+          "inputTokens": 1959467,
+          "outputTokens": 218755,
+          "cacheReadTokens": 26963264,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 29141486,
+          "cacheHitRate": 0.9322516604673328
+        },
+        "y": {
+          "calls": 342,
+          "inputTokens": 790220,
+          "outputTokens": 365411,
+          "cacheReadTokens": 56494464,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 57650095,
+          "cacheHitRate": 0.9862053878136082
+        }
+      },
+      "project": {
+        "C:\\Users\\29322\\Documents\\deepseek-harness\\default-workspace": {
+          "calls": 1,
+          "inputTokens": 917,
+          "outputTokens": 95,
+          "cacheReadTokens": 256,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 1268,
+          "cacheHitRate": 0.21824381926683717
+        },
+        "D:\\dsh": {
+          "calls": 1262,
+          "inputTokens": 4375729,
+          "outputTokens": 1575676,
+          "cacheReadTokens": 188398784,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 194350189,
+          "cacheHitRate": 0.9773013095356646
+        }
+      },
+      "origin": {
+        "main": {
+          "calls": 1148,
+          "inputTokens": 4343856,
+          "outputTokens": 1426358,
+          "cacheReadTokens": 177647552,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 183417766,
+          "cacheHitRate": 0.9761315325391625
+        },
+        "subagent": {
+          "calls": 134,
+          "inputTokens": 385752,
+          "outputTokens": 152356,
+          "cacheReadTokens": 10751616,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 11289724,
+          "cacheHitRate": 0.965364168625837
+        }
+      },
+      "account": {
+        "unknown": {
+          "calls": 1,
+          "inputTokens": 917,
+          "outputTokens": 95,
+          "cacheReadTokens": 256,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 1268,
+          "cacheHitRate": 0.21824381926683717
+        },
+        "fd8e6097-d022-4469-94ab-93f3797bce25": {
+          "calls": 1281,
+          "inputTokens": 4728691,
+          "outputTokens": 1578619,
+          "cacheReadTokens": 188398912,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 194706222,
+          "cacheHitRate": 0.9755151986223326
+        }
+      },
+      "day": {
+        "2026-10-13": {
+          "calls": 1,
+          "inputTokens": 917,
+          "outputTokens": 95,
+          "cacheReadTokens": 256,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 1268,
+          "cacheHitRate": 0.21824381926683717
+        },
+        "2026-11-22": {
+          "calls": 346,
+          "inputTokens": 557261,
+          "outputTokens": 489269,
+          "cacheReadTokens": 48094976,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 49141506,
+          "cacheHitRate": 0.9885460354063473
+        },
+        "2026-11-23": {
+          "calls": 272,
+          "inputTokens": 1302309,
+          "outputTokens": 379296,
+          "cacheReadTokens": 54296064,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 55977669,
+          "cacheHitRate": 0.9765764908264492
+        },
+        "2026-11-24": {
+          "calls": 65,
+          "inputTokens": 119434,
+          "outputTokens": 125888,
+          "cacheReadTokens": 2550144,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 2795466,
+          "cacheHitRate": 0.955261093700952
+        },
+        "2026-12-02": {
+          "calls": 135,
+          "inputTokens": 236399,
+          "outputTokens": 122792,
+          "cacheReadTokens": 16143104,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 16502295,
+          "cacheHitRate": 0.9855673887052617
+        },
+        "2026-12-08": {
+          "calls": 26,
+          "inputTokens": 278812,
+          "outputTokens": 26430,
+          "cacheReadTokens": 2731776,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 3037018,
+          "cacheHitRate": 0.9073895199210253
+        },
+        "2026-12-10": {
+          "calls": 437,
+          "inputTokens": 2234476,
+          "outputTokens": 434944,
+          "cacheReadTokens": 64582848,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 67252268,
+          "cacheHitRate": 0.9665584332590152
+        }
+      }
+    },
+    "gpt-6-astra": {
+      "provider": {
+        "xingchi-as": {
+          "calls": 1,
+          "inputTokens": 0,
+          "outputTokens": 0,
+          "cacheReadTokens": 0,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 0,
+          "cacheHitRate": 0
+        }
+      },
+      "project": {},
+      "origin": {
+        "main": {
+          "calls": 1,
+          "inputTokens": 0,
+          "outputTokens": 0,
+          "cacheReadTokens": 0,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 0,
+          "cacheHitRate": 0
+        }
+      },
+      "account": {
+        "fd8e6097-d022-4469-94ab-93f3797bce25": {
+          "calls": 1,
+          "inputTokens": 0,
+          "outputTokens": 0,
+          "cacheReadTokens": 0,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 0,
+          "cacheHitRate": 0
+        }
+      },
+      "day": {
+        "2026-11-28": {
+          "calls": 1,
+          "inputTokens": 0,
+          "outputTokens": 0,
+          "cacheReadTokens": 0,
+          "cacheWriteTokens": 0,
+          "reasoningTokens": 0,
+          "totalTokens": 0,
+          "cacheHitRate": 0
+        }
+      }
+    }
+  },
+  "byModelName": {
+    "deepseek-v4.1-flash": {
+      "calls": 1282,
+      "inputTokens": 4729608,
+      "outputTokens": 1578714,
+      "cacheReadTokens": 188399168,
+      "cacheWriteTokens": 0,
+      "reasoningTokens": 0,
+      "totalTokens": 194707490,
+      "cacheHitRate": 0.9755105992076499
+    },
+    "gpt-6.1-sol": {
+      "calls": 919,
+      "inputTokens": 24526122,
+      "outputTokens": 638183,
+      "cacheReadTokens": 88489376,
+      "cacheWriteTokens": 0,
+      "reasoningTokens": 0,
+      "totalTokens": 113653681,
+      "cacheHitRate": 0.7829844363469513
+    },
+    "happycoding/deepseek-v4.1-flash": {
+      "calls": 349,
+      "inputTokens": 710769,
+      "outputTokens": 442498,
+      "cacheReadTokens": 33814656,
+      "cacheWriteTokens": 0,
+      "reasoningTokens": 0,
+      "totalTokens": 34967923,
+      "cacheHitRate": 0.9794131715974532
+    },
+    "ultrarouter/deepseek-v4.1-flash": {
+      "calls": 20,
+      "inputTokens": 62957,
+      "outputTokens": 8469,
+      "cacheReadTokens": 289408,
+      "cacheWriteTokens": 0,
+      "reasoningTokens": 0,
+      "totalTokens": 360834,
+      "cacheHitRate": 0.8213301548110624
+    },
+    "xingchiapi/gpt-6.1-sol": {
+      "calls": 18,
+      "inputTokens": 52967,
+      "outputTokens": 4942,
+      "cacheReadTokens": 154939,
+      "cacheWriteTokens": 0,
+      "reasoningTokens": 0,
+      "totalTokens": 212848,
+      "cacheHitRate": 0.7452358277298394
+    },
+    "ultrarouter/gpt-6.1-sol": {
+      "calls": 11,
+      "inputTokens": 55953,
+      "outputTokens": 3262,
+      "cacheReadTokens": 45952,
+      "cacheWriteTokens": 0,
+      "reasoningTokens": 0,
+      "totalTokens": 105167,
+      "cacheHitRate": 0.45092978754722535
+    },
+    "gpt-6-astra": {
+      "calls": 1,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "cacheReadTokens": 0,
+      "cacheWriteTokens": 0,
+      "reasoningTokens": 0,
+      "totalTokens": 0,
+      "cacheHitRate": 0
+    }
+  },
+  "byProject": {
+    "D:\\dsh": {
+      "calls": 2012,
+      "inputTokens": 27652184,
+      "outputTokens": 2095217,
+      "cacheReadTokens": 267643965,
+      "cacheWriteTokens": 0,
+      "reasoningTokens": 0,
+      "totalTokens": 297391366,
+      "cacheHitRate": 0.9063577899893304
+    },
+    "C:\\Users\\29322\\Documents\\deepseek-harness\\default-workspace": {
+      "calls": 556,
+      "inputTokens": 2088709,
+      "outputTokens": 576470,
+      "cacheReadTokens": 43534821,
+      "cacheWriteTokens": 0,
+      "reasoningTokens": 0,
+      "totalTokens": 46200000,
+      "cacheHitRate": 0.9542186016733032
+    }
+  },
+  "byOrigin": {
+    "subagent": {
+      "calls": 654,
+      "inputTokens": 5712709,
+      "outputTokens": 447661,
+      "cacheReadTokens": 60973610,
+      "cacheWriteTokens": 0,
+      "reasoningTokens": 0,
+      "totalTokens": 67133980,
+      "cacheHitRate": 0.9143346178696713
+    },
+    "main": {
+      "calls": 1946,
+      "inputTokens": 24425667,
+      "outputTokens": 2228407,
+      "cacheReadTokens": 250219889,
+      "cacheWriteTokens": 0,
+      "reasoningTokens": 0,
+      "totalTokens": 276873963,
+      "cacheHitRate": 0.9110647652350872
+    }
+  },
+  "failedAttempts": null,
+  "accounts": {
+    "unknown": {
+      "calls": 518,
+      "inputTokens": 1774795,
+      "outputTokens": 391416,
+      "cacheReadTokens": 40688685,
+      "cacheWriteTokens": 0,
+      "reasoningTokens": 0,
+      "totalTokens": 42854896,
+      "firstAt": 1791872893986,
+      "lastAt": 1795318921441,
+      "cacheHitRate": 0.9582042027643518
+    },
+    "fd8e6097-d022-4469-94ab-93f3797bce25": {
+      "calls": 2082,
+      "inputTokens": 28363581,
+      "outputTokens": 2284652,
+      "cacheReadTokens": 270504814,
+      "cacheWriteTokens": 0,
+      "reasoningTokens": 0,
+      "totalTokens": 301153047,
+      "firstAt": 1794549916538,
+      "lastAt": 1796887221274,
+      "cacheHitRate": 0.9050967533719984
+    }
+  },
+  "currentAccount": {
+    "id": "fd8e6097-d022-4469-94ab-93f3797bce25",
+    "name": "Y.",
+    "balance": [
+      {
+        "currency": "CNY",
+        "balance": "0E-16"
+      }
+    ],
+    "bonus": [
+      {
+        "currency": "CNY",
+        "balance": "0"
+      }
+    ],
+    "usageUrl": "https://platform.deepseek.com/usage",
+    "topUpUrl": "https://platform.deepseek.com/top_up",
+    "refreshedAt": 1796886934619
+  },
+  "bySession": {},
+  "balance": {
+    "sites": []
+  },
+  "sessionCount": 80,
+  "scannedCount": 71,
+  "scan": {
+    "active": false,
+    "done": 0,
+    "total": 0,
+    "startedAt": 0,
+    "finishedAt": 0
+  },
+  "buildId": "189811:1796886308431|balance.js:29292:1795324351868|memory.js:2942:1795324351873|pricing.js:31313:1796885851375|providers.js:41182:1795324351876|push.js:18841:1795324351878|quota.js:36885:1795324351879|reload.js:13819:1795324351880|selfcheck.js:6324:1795324351882|sync.js:18790:1795324351883|updater.js:25888:1795324351884|zstd.js:3274:1795324351885",
+  "integrity": {
+    "seenKeys": 2600,
+    "totalCalls": 2600,
+    "consistent": true
+  },
+  "storePath": "C:\\Users\\29322\\.dsh\\token-metrics\\usage.json",
+  "repositoryUrl": "https://github.com/hugoyee75-cmyk/dsh-token-metrics",
+  "failures": {
+    "total": 6,
+    "byDayFacets": {
+      "2026-12-10": {
+        "provider": {
+          "y": 3,
+          "xc": 1
+        },
+        "model": {
+          "y/deepseek-v4.1-flash": 3,
+          "xc/gpt-6.1-sol": 1
+        },
+        "origin": {
+          "main": 4
+        },
+        "project": {
+          "D:\\dsh": 4
+        }
+      },
+      "2026-12-08": {
+        "provider": {
+          "y": 2
+        },
+        "model": {
+          "y/deepseek-v4.1-flash": 2
+        },
+        "origin": {
+          "main": 2
+        },
+        "project": {
+          "D:\\dsh": 2
+        }
+      }
+    }
+  }
+}

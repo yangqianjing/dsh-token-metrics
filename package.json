@@ -1,0 +1,78 @@
+{
+  "name": "@yangqianjing/dsh-token-metrics",
+  "version": "0.5.0",
+  "private": false,
+  "type": "module",
+  "description": "统计所有经过 DeepSeek Harness 的模型调用：Token 用量、成本核算（含峰谷计价）、首字延迟与输出速度、供应商余额与配额、预算，并按模型/供应商/项目/来源/账号/日期拆分。",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "src",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "docs",
+    "README.md",
+    "README.en.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-renderer",
+        "@deepseek-ai/dsh-client-locale"
+      ]
+    }
+  },
+  "scripts": {
+    "check": "node --check index.js && node --check client.js && node --check src/quota.js && node --check src/zstd.js && node --check src/reload.js && node scripts/check-manifest.mjs",
+    "test": "node test/client-no-upstream.mjs",
+    "sync": "node scripts/sync-from-profile.mjs"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yangqianjing/dsh-token-metrics.git"
+  },
+  "homepage": "https://github.com/yangqianjing/dsh-token-metrics#readme",
+  "bugs": {
+    "url": "https://github.com/yangqianjing/dsh-token-metrics/issues"
+  },
+  "author": "yangqianjing",
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "deepseek",
+    "token-usage",
+    "usage-statistics",
+    "cost-tracking",
+    "balance-monitor",
+    "observability",
+    "performance-metrics",
+    "budget-tracking"
+  ],
+  "engines": {
+    "node": "^22.19.0 || >=24.0.0",
+    "dsh": ">=0.2.0"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "^4.0.5"
+  },
+  "peerDependenciesMeta": {
+    "@deepseek-ai/cordis": {
+      "optional": true
+    }
+  }
+}
